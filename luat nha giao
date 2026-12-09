@@ -1,0 +1,2294 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Học Nhanh Luật Nhà Giáo 2025 (Luật số 73/2025/QH15)</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Be Vietnam Pro & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Be Vietnam Pro"', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              50: '#f0f4f8',
+              100: '#d9e2ec',
+              200: '#bcccdc',
+              300: '#9fb3c8',
+              400: '#829ab1',
+              500: '#627d98',
+              600: '#486581',
+              700: '#334e68',
+              800: '#243b53',
+              900: '#102a43',
+            },
+            cream: {
+              50: '#fdfcf8',
+              100: '#f8f5ec',
+              200: '#efe9d8',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #f8f6f1;
+      color: #102a43;
+      font-family: 'Be Vietnam Pro', 'Inter', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1efe9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #bcccdc;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #829ab1;
+    }
+
+    /* Cloze Deletion (Active Recall) Styling */
+    .cloze-word {
+      display: inline-block;
+      transition: all 0.2s ease;
+      border-radius: 0.375rem;
+      padding: 0.05rem 0.35rem;
+      margin: 0 0.05rem;
+    }
+    .cloze-normal {
+      font-weight: 600;
+      color: #1e3a8a;
+      background-color: #eff6ff;
+    }
+    .cloze-hidden {
+      background-color: #243b53;
+      color: transparent !important;
+      cursor: pointer;
+      user-select: none;
+      position: relative;
+      box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.2);
+    }
+    .cloze-hidden::after {
+      content: '•••';
+      color: #9fb3c8;
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 0.75rem;
+      letter-spacing: 1px;
+    }
+    .cloze-hidden:hover {
+      background-color: #334e68;
+    }
+    .cloze-revealed {
+      background-color: #fef3c7;
+      color: #92400e;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px dashed #f59e0b;
+    }
+
+    /* 3D Flashcard Flip */
+    .perspective-1000 {
+      perspective: 1200px;
+    }
+    .flip-card-inner {
+      position: relative;
+      width: 100%;
+      min-height: 360px;
+      transition: transform 0.55s cubic-bezier(0.4, 0.2, 0.2, 1);
+      transform-style: preserve-3d;
+    }
+    .flip-card-inner.is-flipped {
+      transform: rotateY(180deg);
+    }
+    .flip-card-face {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: 1.25rem;
+    }
+    .flip-card-back {
+      transform: rotateY(180deg);
+    }
+
+    /* Shake animation for wrong match */
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      20%, 60% { transform: translateX(-5px); }
+      40%, 80% { transform: translateX(5px); }
+    }
+    .animate-shake {
+      animation: shake 0.35s ease-in-out;
+    }
+
+    /* Hide scrollbar for horizontal pill lists */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- ==================== HEADER & PROGRESS BAR ==================== -->
+  <header class="sticky top-0 z-30 bg-navy-900 text-white shadow-lg border-b border-navy-800">
+    <div class="max-w-6xl mx-auto px-4 py-3">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5">
+        <!-- Brand -->
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-amber-400/20 border border-amber-300/40 flex items-center justify-center text-xl shadow-inner">
+              ⚖️
+            </div>
+            <div>
+              <h1 class="text-base sm:text-lg font-extrabold tracking-tight leading-tight text-white">
+                Học Nhanh Luật Nhà Giáo 2025
+              </h1>
+              <p class="text-xs text-navy-200">
+                Luật số 73/2025/QH15 • 9 Chương • 42 Điều • Hiệu lực 01/01/2026
+              </p>
+            </div>
+          </div>
+          <!-- Mobile Reset Button -->
+          <button onclick="openResetModal()" class="sm:hidden text-xs px-2.5 py-1.5 rounded-lg bg-navy-800 hover:bg-navy-700 text-navy-200 border border-navy-700 transition" title="Đặt lại tiến độ">
+            ↺ Đặt lại
+          </button>
+        </div>
+
+        <!-- Progress Summary -->
+        <div class="flex items-center gap-3 sm:min-w-[290px]">
+          <div class="flex-1">
+            <div class="flex items-center justify-between text-xs mb-1">
+              <span class="text-navy-200 font-medium">Tiến độ thuộc lòng</span>
+              <span id="headerProgressText" class="font-bold text-amber-300">0/42 Điều (0%)</span>
+            </div>
+            <div class="w-full h-2.5 bg-navy-800 rounded-full overflow-hidden border border-navy-700">
+              <div id="headerProgressBar" class="h-full bg-gradient-to-r from-amber-400 to-emerald-400 rounded-full transition-all duration-500" style="width: 0%"></div>
+            </div>
+          </div>
+          <button onclick="openResetModal()" class="hidden sm:inline-flex items-center gap-1 text-xs px-3 py-2 rounded-xl bg-navy-800 hover:bg-navy-700 text-navy-100 border border-navy-700 transition font-medium" title="Đặt lại toàn bộ tiến độ">
+            <span>↺</span> Đặt lại
+          </button>
+        </div>
+      </div>
+
+      <!-- 4 Main Navigation Tabs -->
+      <nav class="mt-3 flex gap-1.5 overflow-x-auto no-scrollbar pb-0.5" aria-label="Điều hướng chính">
+        <button onclick="switchTab('study')" id="tab-btn-study" class="tab-btn flex-1 min-w-fit flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition">
+          <span>📖</span> <span>Sổ tay & Ẩn từ khóa</span>
+        </button>
+        <button onclick="switchTab('flashcard')" id="tab-btn-flashcard" class="tab-btn flex-1 min-w-fit flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition">
+          <span>🃏</span> <span>Flashcard Thông minh</span>
+        </button>
+        <button onclick="switchTab('quiz')" id="tab-btn-quiz" class="tab-btn flex-1 min-w-fit flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition">
+          <span>🎯</span> <span>Luyện thi & Ghép cặp</span>
+        </button>
+        <button onclick="switchTab('cheatsheet')" id="tab-btn-cheatsheet" class="tab-btn flex-1 min-w-fit flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition">
+          <span>🧠</span> <span>Mẹo nhớ & Con số vàng</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-5 sm:py-6">
+
+    <!-- ==================== TAB 1: SỔ TAY & ẨN TỪ KHÓA ==================== -->
+    <section id="tab-study" class="tab-panel space-y-4">
+      <!-- Control Panel -->
+      <div class="bg-white rounded-2xl shadow-sm border border-navy-100 p-4 space-y-3.5">
+        <div class="flex flex-col md:flex-row gap-3">
+          <!-- Search -->
+          <div class="relative flex-1">
+            <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-navy-400">🔍</span>
+            <input id="studySearch" type="text" placeholder="Tìm theo số điều (VD: Điều 23), tiêu đề hoặc từ khóa (VD: nghỉ hưu, lương)..." class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-navy-200 bg-cream-50 text-sm focus:outline-none focus:ring-2 focus:ring-navy-500 focus:bg-white transition" oninput="renderStudyList()" />
+          </div>
+          <!-- Status Filter -->
+          <div class="flex items-center gap-1.5 bg-navy-50 p-1 rounded-xl border border-navy-100 overflow-x-auto no-scrollbar">
+            <button onclick="setStudyStatusFilter('all')" data-status-filter="all" class="status-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition">Tất cả</button>
+            <button onclick="setStudyStatusFilter('unlearned')" data-status-filter="unlearned" class="status-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition">Chưa học</button>
+            <button onclick="setStudyStatusFilter('review')" data-status-filter="review" class="status-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition">Cần ôn</button>
+            <button onclick="setStudyStatusFilter('mastered')" data-status-filter="mastered" class="status-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition">Đã thuộc</button>
+          </div>
+        </div>
+
+        <!-- Chapter Filter Pills -->
+        <div id="studyChapterFilters" class="flex gap-1.5 overflow-x-auto no-scrollbar pb-1"></div>
+
+        <!-- Cloze Mode & Expand Controls -->
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-navy-100">
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="clozeToggleBtn" onclick="toggleClozeMode()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition">
+              <span id="clozeIcon">👁️</span>
+              <span id="clozeLabel">Chế độ Che từ khóa (Cloze): TẮT</span>
+            </button>
+            <div id="clozeSubControls" class="hidden items-center gap-1.5">
+              <button onclick="revealAllCloze(true)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100 transition">Hiện tất cả</button>
+              <button onclick="revealAllCloze(false)" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-navy-50 text-navy-700 border border-navy-200 hover:bg-navy-100 transition">Ẩn tất cả</button>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <span id="studyCountBadge" class="text-xs font-medium text-navy-500">Hiển thị 42/42 Điều</span>
+            <button onclick="toggleExpandAll(true)" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold text-navy-700 bg-navy-50 hover:bg-navy-100 border border-navy-200 transition">Mở hết</button>
+            <button onclick="toggleExpandAll(false)" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold text-navy-700 bg-navy-50 hover:bg-navy-100 border border-navy-200 transition">Thu gọn</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Articles List -->
+      <div id="studyList" class="space-y-3"></div>
+    </section>
+
+    <!-- ==================== TAB 2: FLASHCARD THÔNG MINH ==================== -->
+    <section id="tab-flashcard" class="tab-panel hidden space-y-5">
+      <!-- Flashcard Controls -->
+      <div class="bg-white rounded-2xl shadow-sm border border-navy-100 p-4 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2.5">
+          <select id="fcChapterSelect" onchange="initFlashcards()" class="px-3.5 py-2 rounded-xl border border-navy-200 bg-cream-50 text-sm font-medium text-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-500">
+            <option value="all">Tất cả 9 Chương (42 Điều)</option>
+          </select>
+
+          <select id="fcModeSelect" onchange="renderCurrentFlashcard()" class="px-3.5 py-2 rounded-xl border border-navy-200 bg-cream-50 text-sm font-medium text-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-500">
+            <option value="num-to-content">Mặt trước: Số Điều → Tên & Nội dung</option>
+            <option value="title-to-num">Mặt trước: Tên Điều → Số Điều & Nội dung</option>
+            <option value="hint-to-num">Mặt trước: Nội dung/Gợi ý → Số Điều</option>
+          </select>
+
+          <label class="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-navy-50 border border-navy-100 text-xs sm:text-sm font-medium text-navy-800 cursor-pointer select-none">
+            <input id="fcOnlyUnmastered" type="checkbox" onchange="initFlashcards()" class="rounded text-navy-700 focus:ring-navy-500 w-4 h-4" />
+            <span>Chỉ học Điều chưa thuộc</span>
+          </label>
+        </div>
+
+        <div class="flex items-center justify-between lg:justify-end gap-2">
+          <button onclick="shuffleFlashcards()" class="px-3 py-2 rounded-xl bg-navy-50 hover:bg-navy-100 text-navy-800 border border-navy-200 text-xs sm:text-sm font-semibold transition">
+            🔀 Trộn thẻ
+          </button>
+          <span id="fcCounter" class="px-3 py-1.5 rounded-xl bg-navy-900 text-amber-300 text-xs sm:text-sm font-bold">
+            0 / 0
+          </span>
+        </div>
+      </div>
+
+      <!-- Flashcard Stage -->
+      <div id="fcStage" class="max-w-3xl mx-auto">
+        <div id="fcEmptyState" class="hidden bg-white rounded-2xl border border-navy-100 p-10 text-center space-y-3">
+          <div class="text-5xl">🎉</div>
+          <h3 class="text-lg font-bold text-navy-900">Tuyệt vời! Bạn đã thuộc hết các Điều trong phạm vi này!</h3>
+          <p class="text-sm text-navy-600">Hãy bỏ chọn "Chỉ học Điều chưa thuộc" hoặc chuyển sang Chương khác để ôn tập thêm.</p>
+          <button onclick="document.getElementById('fcOnlyUnmastered').checked=false; initFlashcards();" class="px-4 py-2.5 rounded-xl bg-navy-900 text-white text-sm font-semibold hover:bg-navy-800 transition">
+            Học lại tất cả thẻ
+          </button>
+        </div>
+
+        <div id="fcCardWrapper" class="space-y-4">
+          <!-- 3D Card -->
+          <div class="perspective-1000 cursor-pointer" onclick="flipFlashcard()">
+            <div id="fcInner" class="flip-card-inner">
+              <!-- Front Face -->
+              <div class="flip-card-face bg-gradient-to-br from-navy-900 via-navy-800 to-navy-900 text-white p-6 sm:p-8 shadow-xl border border-navy-700 flex flex-col justify-between">
+                <div class="flex items-center justify-between text-xs text-navy-200">
+                  <span id="fcFrontChapter" class="px-2.5 py-1 rounded-lg bg-white/10 font-medium">Chương I</span>
+                  <span id="fcFrontStatus" class="px-2.5 py-1 rounded-lg bg-white/10 font-medium">Chưa học</span>
+                </div>
+
+                <div class="my-auto py-6 text-center space-y-3">
+                  <div id="fcFrontBadge" class="inline-block text-xs uppercase tracking-wider font-bold text-amber-300 bg-amber-400/15 px-3 py-1 rounded-full border border-amber-300/30">
+                    Mặt trước
+                  </div>
+                  <h2 id="fcFrontMain" class="text-2xl sm:text-3xl font-extrabold leading-snug text-white"></h2>
+                  <p id="fcFrontSub" class="text-sm sm:text-base text-navy-200 max-w-xl mx-auto leading-relaxed"></p>
+                </div>
+
+                <div class="text-center text-xs text-navy-300 flex items-center justify-center gap-2">
+                  <span>👆 Chạm vào thẻ hoặc nhấn <kbd class="px-1.5 py-0.5 rounded bg-white/15 text-white font-mono">Space</kbd> để lật xem đáp án</span>
+                </div>
+              </div>
+
+              <!-- Back Face -->
+              <div class="flip-card-face flip-card-back bg-white text-navy-900 p-5 sm:p-7 shadow-xl border-2 border-navy-200 flex flex-col overflow-y-auto">
+                <div class="flex items-center justify-between gap-2 pb-3 border-b border-navy-100">
+                  <div>
+                    <span id="fcBackChapter" class="text-xs font-bold uppercase tracking-wider text-navy-500">Chương I</span>
+                    <h3 id="fcBackTitle" class="text-lg sm:text-xl font-extrabold text-navy-900"></h3>
+                  </div>
+                  <span class="text-xs px-2.5 py-1 rounded-lg bg-navy-50 text-navy-600 font-semibold shrink-0">Đáp án</span>
+                </div>
+
+                <div id="fcBackContent" class="py-3.5 text-sm text-navy-800 space-y-2 flex-1 overflow-y-auto max-h-[260px] pr-1"></div>
+
+                <div class="mt-2 p-3 rounded-xl bg-amber-50 border border-amber-200 text-xs sm:text-sm text-amber-900">
+                  <span class="font-bold">💡 Mẹo nhớ nhanh:</span>
+                  <span id="fcBackTip"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Rating & Navigation Buttons -->
+          <div class="grid grid-cols-3 gap-2.5">
+            <button onclick="rateFlashcard('forgot')" class="p-3 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-800 border border-rose-200 font-semibold text-xs sm:text-sm transition flex flex-col items-center gap-0.5 shadow-sm">
+              <span class="text-base">🔁 Quên</span>
+              <span class="text-[11px] font-normal text-rose-600">Đưa xuống cuối để lặp lại</span>
+            </button>
+            <button onclick="rateFlashcard('review')" class="p-3 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 font-semibold text-xs sm:text-sm transition flex flex-col items-center gap-0.5 shadow-sm">
+              <span class="text-base">📝 Hơi nhớ</span>
+              <span class="text-[11px] font-normal text-amber-700">Đánh dấu Cần ôn</span>
+            </button>
+            <button onclick="rateFlashcard('mastered')" class="p-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-semibold text-xs sm:text-sm transition flex flex-col items-center gap-0.5 shadow-sm">
+              <span class="text-base">✅ Thuộc lòng</span>
+              <span class="text-[11px] font-normal text-emerald-700">Đánh dấu Đã thuộc</span>
+            </button>
+          </div>
+
+          <div class="flex items-center justify-between text-xs text-navy-500 pt-1">
+            <button onclick="prevFlashcard()" class="px-3 py-1.5 rounded-lg bg-white border border-navy-200 hover:bg-navy-50 font-semibold text-navy-700 transition">← Thẻ trước</button>
+            <span class="hidden sm:inline">Phím tắt: <kbd class="px-1.5 py-0.5 bg-white border rounded font-mono">Space</kbd> Lật • <kbd class="px-1.5 py-0.5 bg-white border rounded font-mono">←</kbd> <kbd class="px-1.5 py-0.5 bg-white border rounded font-mono">→</kbd> Chuyển thẻ</span>
+            <button onclick="nextFlashcard()" class="px-3 py-1.5 rounded-lg bg-white border border-navy-200 hover:bg-navy-50 font-semibold text-navy-700 transition">Thẻ sau →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: LUYỆN THI & GHÉP CẶP ==================== -->
+    <section id="tab-quiz" class="tab-panel hidden space-y-5">
+      <!-- Sub-mode Switcher -->
+      <div class="flex justify-center">
+        <div class="inline-flex bg-white p-1.5 rounded-2xl shadow-sm border border-navy-100 gap-1">
+          <button onclick="switchQuizSubMode('quiz')" id="submode-btn-quiz" class="px-5 py-2.5 rounded-xl text-sm font-bold transition">
+            📝 Trắc nghiệm (Quiz)
+          </button>
+          <button onclick="switchQuizSubMode('match')" id="submode-btn-match" class="px-5 py-2.5 rounded-xl text-sm font-bold transition">
+            ⚡ Ghép Số Điều & Tên Điều
+          </button>
+        </div>
+      </div>
+
+      <!-- SUBMODE A: QUIZ -->
+      <div id="quiz-submode-quiz" class="max-w-3xl mx-auto space-y-4">
+        <!-- Setup Screen -->
+        <div id="quizSetup" class="bg-white rounded-2xl shadow-sm border border-navy-100 p-6 space-y-5">
+          <div class="text-center space-y-1">
+            <h2 class="text-xl font-extrabold text-navy-900">Luyện tập Trắc nghiệm Luật Nhà giáo 2025</h2>
+            <p class="text-sm text-navy-600">Câu hỏi tự động tổng hợp từ 42 Điều, kết hợp hỏi con số, điều kiện, thẩm quyền và hành vi bị cấm.</p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="space-y-1.5">
+              <label class="text-xs font-bold uppercase tracking-wider text-navy-500">Phạm vi ôn tập</label>
+              <select id="quizScope" class="w-full px-3.5 py-2.5 rounded-xl border border-navy-200 bg-cream-50 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-navy-500">
+                <option value="all">Toàn bộ Luật (9 Chương - 42 Điều)</option>
+              </select>
+            </div>
+            <div class="space-y-1.5">
+              <label class="text-xs font-bold uppercase tracking-wider text-navy-500">Số lượng câu hỏi</label>
+              <select id="quizCount" class="w-full px-3.5 py-2.5 rounded-xl border border-navy-200 bg-cream-50 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-navy-500">
+                <option value="10">10 câu (Nhanh)</option>
+                <option value="20" selected>20 câu (Tiêu chuẩn)</option>
+                <option value="30">30 câu (Chuyên sâu)</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="quizBestScoreBanner" class="hidden p-3.5 rounded-xl bg-navy-50 border border-navy-100 flex items-center justify-between text-xs sm:text-sm text-navy-800">
+            <span>🏆 Thành tích gần nhất / Cao nhất:</span>
+            <span id="quizStatsText" class="font-bold text-navy-900"></span>
+          </div>
+
+          <button onclick="startQuiz()" class="w-full py-3.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm sm:text-base shadow-md transition">
+            🚀 Bắt đầu làm bài ngay
+          </button>
+        </div>
+
+        <!-- Active Quiz Screen -->
+        <div id="quizActive" class="hidden bg-white rounded-2xl shadow-sm border border-navy-100 p-5 sm:p-7 space-y-5">
+          <div class="flex items-center justify-between text-xs sm:text-sm font-semibold text-navy-600">
+            <span id="quizProgressLabel">Câu 1 / 20</span>
+            <span id="quizLiveScore" class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">Đúng: 0</span>
+          </div>
+          <div class="w-full h-2 bg-navy-100 rounded-full overflow-hidden">
+            <div id="quizProgressBar" class="h-full bg-navy-800 transition-all duration-300" style="width: 5%"></div>
+          </div>
+
+          <div class="space-y-2">
+            <span id="quizQuestionType" class="inline-block text-xs font-bold px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 border border-amber-200">Hỏi số Điều</span>
+            <h3 id="quizQuestionText" class="text-base sm:text-lg font-bold text-navy-900 leading-relaxed"></h3>
+          </div>
+
+          <div id="quizOptions" class="space-y-2.5"></div>
+
+          <div id="quizFeedback" class="hidden p-4 rounded-xl text-sm leading-relaxed border"></div>
+
+          <div class="flex justify-between items-center pt-2">
+            <button onclick="resetQuizToSetup()" class="text-xs font-semibold text-navy-500 hover:text-navy-800 transition">← Thoát bài làm</button>
+            <button id="quizNextBtn" onclick="nextQuizQuestion()" class="hidden px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-sm font-bold transition">
+              Câu tiếp theo →
+            </button>
+          </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="quizResult" class="hidden bg-white rounded-2xl shadow-sm border border-navy-100 p-6 sm:p-8 space-y-6">
+          <div class="text-center space-y-2">
+            <div id="quizResultEmoji" class="text-5xl">🏆</div>
+            <h2 class="text-2xl font-extrabold text-navy-900">Hoàn thành bài luyện tập!</h2>
+            <p id="quizResultScore" class="text-lg font-bold text-emerald-700"></p>
+          </div>
+
+          <div id="quizWrongListWrapper" class="hidden space-y-3">
+            <h3 class="text-sm font-bold uppercase tracking-wider text-rose-700">📌 Các câu làm sai cần ôn lại:</h3>
+            <div id="quizWrongList" class="space-y-2.5 max-h-80 overflow-y-auto pr-1"></div>
+          </div>
+
+          <div class="flex flex-wrap gap-3 justify-center">
+            <button onclick="startQuiz()" class="px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-sm font-bold transition">🔄 Làm đề mới</button>
+            <button onclick="resetQuizToSetup()" class="px-5 py-2.5 rounded-xl bg-navy-50 hover:bg-navy-100 text-navy-800 border border-navy-200 text-sm font-bold transition">⚙️ Đổi phạm vi</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUBMODE B: SPEED MATCH -->
+      <div id="quiz-submode-match" class="hidden max-w-4xl mx-auto space-y-4">
+        <div class="bg-white rounded-2xl shadow-sm border border-navy-100 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-2">
+            <select id="matchScopeSelect" onchange="startSpeedMatch()" class="px-3.5 py-2 rounded-xl border border-navy-200 bg-cream-50 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-navy-500">
+              <option value="random6">🎲 Ngẫu nhiên 6 Điều</option>
+            </select>
+            <button onclick="startSpeedMatch()" class="px-3.5 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs sm:text-sm font-bold transition">
+              🔄 Ván mới
+            </button>
+          </div>
+          <div class="flex items-center gap-3 text-xs sm:text-sm font-bold">
+            <span class="px-3 py-1.5 rounded-xl bg-navy-50 text-navy-800 border border-navy-100">⏱️ <span id="matchTimer">00:00</span></span>
+            <span class="px-3 py-1.5 rounded-xl bg-rose-50 text-rose-700 border border-rose-100">❌ Sai: <span id="matchMistakes">0</span></span>
+            <span class="px-3 py-1.5 rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-100">✅ <span id="matchProgress">0/6</span></span>
+          </div>
+        </div>
+
+        <div id="matchWinBanner" class="hidden bg-emerald-50 border border-emerald-200 rounded-2xl p-5 text-center space-y-2">
+          <div class="text-3xl">🎉</div>
+          <h3 class="text-lg font-extrabold text-emerald-900">Xuất sắc! Bạn đã ghép đúng toàn bộ!</h3>
+          <p id="matchWinStats" class="text-sm text-emerald-800 font-medium"></p>
+          <button onclick="startSpeedMatch()" class="mt-2 px-5 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-bold transition">Chơi ván tiếp theo</button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Left Column: Article Numbers -->
+          <div class="bg-white rounded-2xl shadow-sm border border-navy-100 p-4 space-y-2.5">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-navy-500 px-1">Cột 1: Số Điều</h3>
+            <div id="matchColLeft" class="space-y-2"></div>
+          </div>
+          <!-- Right Column: Article Titles -->
+          <div class="bg-white rounded-2xl shadow-sm border border-navy-100 p-4 space-y-2.5">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-navy-500 px-1">Cột 2: Tên Điều</h3>
+            <div id="matchColRight" class="space-y-2"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: BẢNG MẸO NHỚ & CON SỐ VÀNG ==================== -->
+    <section id="tab-cheatsheet" class="tab-panel hidden space-y-6">
+      <!-- 1. Sơ đồ 9 Chương -->
+      <div class="bg-white rounded-2xl shadow-sm border border-navy-100 p-5 sm:p-6 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h2 class="text-lg sm:text-xl font-extrabold text-navy-900">🗺️ Sơ đồ 9 Chương — Khung xương 42 Điều</h2>
+            <p class="text-xs sm:text-sm text-navy-600">Nhấn vào bất kỳ Chương nào để nhảy thẳng sang Sổ tay ôn tập Chương đó.</p>
+          </div>
+          <span class="text-xs font-semibold px-3 py-1.5 rounded-xl bg-amber-50 text-amber-800 border border-amber-200 self-start">
+            Mẹo nhớ số Điều: 6 - 5 - 2 - 9 - 5 - 4 - 6 - 2 - 3
+          </span>
+        </div>
+        <div id="cheatChapterGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+      </div>
+
+      <!-- 2. Bảng Con Số Vàng -->
+      <div class="bg-white rounded-2xl shadow-sm border border-navy-100 p-5 sm:p-6 space-y-4">
+        <div>
+          <h2 class="text-lg sm:text-xl font-extrabold text-navy-900">🔢 Bảng Con Số Vàng (Cực dễ ra thi)</h2>
+          <p class="text-xs sm:text-sm text-navy-600">Toàn bộ mốc thời gian, độ tuổi, số hiệu quan trọng trong Luật Nhà giáo 2025.</p>
+        </div>
+        <div id="cheatNumbersGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+      </div>
+
+      <!-- 3. Bảng So Sánh Nhanh -->
+      <div class="space-y-4">
+        <h2 class="text-lg sm:text-xl font-extrabold text-navy-900 px-1">⚖️ Bảng So Sánh Nhanh (Tránh nhầm lẫn)</h2>
+
+        <!-- So sánh 1: Giáo viên vs Giảng viên -->
+        <div class="bg-white rounded-2xl shadow-sm border border-navy-100 overflow-hidden">
+          <div class="bg-navy-900 text-white px-5 py-3 font-bold text-sm">1. Giáo viên vs Giảng viên (Điều 4)</div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm text-left">
+              <thead class="bg-navy-50 text-navy-700 text-xs uppercase">
+                <tr>
+                  <th class="px-4 py-3 font-bold w-1/3">Tiêu chí</th>
+                  <th class="px-4 py-3 font-bold w-1/3">Giáo viên (Khoản 1)</th>
+                  <th class="px-4 py-3 font-bold w-1/3">Giảng viên (Khoản 2)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-navy-100 text-navy-800">
+                <tr>
+                  <td class="px-4 py-3 font-semibold bg-cream-50">Cấp học / Trình độ giảng dạy</td>
+                  <td class="px-4 py-3">Mầm non, Phổ thông, GDTX, Dự bị đại học, Giáo dục đặc biệt cho người khuyết tật.</td>
+                  <td class="px-4 py-3">Từ trình độ <strong>Cao đẳng trở lên</strong> (Cao đẳng, Đại học, Sau đại học).</td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-3 font-semibold bg-cream-50">Trong GDNN & Trường đặc thù</td>
+                  <td class="px-4 py-3">Trình độ <strong>sơ cấp, trung cấp</strong> trong cơ sở giáo dục nghề nghiệp.</td>
+                  <td class="px-4 py-3">Trường của cơ quan nhà nước, tổ chức chính trị, lực lượng vũ trang nhân dân.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- So sánh 2: Điều động vs Biệt phái vs Thuyên chuyển -->
+        <div class="bg-white rounded-2xl shadow-sm border border-navy-100 overflow-hidden">
+          <div class="bg-navy-900 text-white px-5 py-3 font-bold text-sm">2. Điều động vs Biệt phái vs Thuyên chuyển (Điều 4, 17, 18, 19)</div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm text-left">
+              <thead class="bg-navy-50 text-navy-700 text-xs uppercase">
+                <tr>
+                  <th class="px-4 py-3 font-bold">Hình thức</th>
+                  <th class="px-4 py-3 font-bold">Bản chất / Căn cứ</th>
+                  <th class="px-4 py-3 font-bold">Lưu ý quan trọng</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-navy-100 text-navy-800">
+                <tr>
+                  <td class="px-4 py-3 font-bold text-navy-900 bg-cream-50">Điều động (Đ.4, Đ.17)</td>
+                  <td class="px-4 py-3">Chuyển từ trường công lập này sang trường công lập khác hoặc cơ quan QLGD <strong>theo yêu cầu của cấp có thẩm quyền</strong>.</td>
+                  <td class="px-4 py-3">Không điều động nữ mang thai/nuôi con dưới <strong>36 tháng</strong>, hoàn cảnh ĐBKK, có vợ/chồng công tác vùng ĐBKK (trừ khi tự nguyện).</td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-3 font-bold text-navy-900 bg-cream-50">Biệt phái (Đ.18)</td>
+                  <td class="px-4 py-3">Thực hiện trong cơ sở giáo dục công lập theo quy định <strong>pháp luật về viên chức</strong>.</td>
+                  <td class="px-4 py-3">Được hưởng <strong>phụ cấp lưu động</strong> (Điều 24).</td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-3 font-bold text-navy-900 bg-cream-50">Thuyên chuyển (Đ.4, Đ.19)</td>
+                  <td class="px-4 py-3">Chuyển sang trường công lập hoặc cơ quan, đơn vị khác <strong>theo nguyện vọng cá nhân</strong>.</td>
+                  <td class="px-4 py-3">Phải có sự đồng ý nơi đi & nơi đến. Không thuyên chuyển nếu chưa đủ <strong>03 năm công tác</strong> (trừ tự nguyện đến vùng ĐBKK) hoặc đang bị kỷ luật/thanh tra.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- So sánh 3: Trình độ chuẩn theo cấp học -->
+        <div class="bg-white rounded-2xl shadow-sm border border-navy-100 overflow-hidden">
+          <div class="bg-navy-900 text-white px-5 py-3 font-bold text-sm">3. Trình độ chuẩn được đào tạo theo từng cấp học (Điều 28)</div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm text-left">
+              <thead class="bg-navy-50 text-navy-700 text-xs uppercase">
+                <tr>
+                  <th class="px-4 py-3 font-bold">Cấp học / Trình độ</th>
+                  <th class="px-4 py-3 font-bold">Trình độ chuẩn yêu cầu</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-navy-100 text-navy-800">
+                <tr>
+                  <td class="px-4 py-3 font-semibold bg-cream-50">Giáo viên Mầm non</td>
+                  <td class="px-4 py-3">Bằng tốt nghiệp <strong>Cao đẳng sư phạm trở lên</strong>.</td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-3 font-semibold bg-cream-50">Giáo viên Tiểu học, THCS, THPT</td>
+                  <td class="px-4 py-3">Bằng <strong>Cử nhân sư phạm trở lên</strong> phù hợp môn/cấp học; HOẶC <strong>Cử nhân chuyên ngành phù hợp + Chứng chỉ nghiệp vụ sư phạm</strong>.</td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-3 font-semibold bg-cream-50">Giảng viên Đại học</td>
+                  <td class="px-4 py-3">Bằng <strong>Thạc sĩ trở lên</strong>.</td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-3 font-semibold bg-cream-50">Giảng dạy Sau đại học / Hướng dẫn luận văn, luận án</td>
+                  <td class="px-4 py-3">Bằng <strong>Tiến sĩ</strong>.</td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-3 font-semibold bg-cream-50">Giáo dục nghề nghiệp</td>
+                  <td class="px-4 py-3">Thực hiện theo quy định của <strong>Luật Giáo dục nghề nghiệp</strong>.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- So sánh 4: Công lập vs Ngoài công lập -->
+        <div class="bg-white rounded-2xl shadow-sm border border-navy-100 overflow-hidden">
+          <div class="bg-navy-900 text-white px-5 py-3 font-bold text-sm">4. Nhà giáo Công lập vs Ngoài công lập</div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm text-left">
+              <thead class="bg-navy-50 text-navy-700 text-xs uppercase">
+                <tr>
+                  <th class="px-4 py-3 font-bold">Nội dung</th>
+                  <th class="px-4 py-3 font-bold">Cơ sở giáo dục Công lập</th>
+                  <th class="px-4 py-3 font-bold">Cơ sở giáo dục Ngoài công lập</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-navy-100 text-navy-800">
+                <tr>
+                  <td class="px-4 py-3 font-semibold bg-cream-50">Luật áp dụng (Quyền, Nghĩa vụ, Cấm, Kỷ luật)</td>
+                  <td class="px-4 py-3">Pháp luật về <strong>viên chức</strong> (Hợp đồng làm việc) + Luật Nhà giáo.</td>
+                  <td class="px-4 py-3">Pháp luật về <strong>lao động</strong> (Hợp đồng lao động) + Luật Nhà giáo.</td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-3 font-semibold bg-cream-50">Chuẩn nghề nghiệp (Đ.13)</td>
+                  <td colspan="2" class="px-4 py-3 text-center font-semibold text-emerald-800 bg-emerald-50/50">Áp dụng THỐNG NHẤT cho cả công lập và ngoài công lập</td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-3 font-semibold bg-cream-50">Tiền lương (Đ.23)</td>
+                  <td class="px-4 py-3">Xếp <strong>cao nhất</strong> trong hệ thống thang bậc lương hành chính sự nghiệp + phụ cấp.</td>
+                  <td class="px-4 py-3">Thực hiện theo quy định của <strong>pháp luật về lao động</strong>.</td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-3 font-semibold bg-cream-50">Đánh giá nhà giáo (Đ.22)</td>
+                  <td class="px-4 py-3">Quy trình theo pháp luật về viên chức.</td>
+                  <td class="px-4 py-3">Quy trình theo quy định của cơ sở giáo dục.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="mt-auto py-4 text-center text-xs text-navy-500 border-t border-navy-100 bg-white">
+    Ứng dụng học tập Luật Nhà giáo số 73/2025/QH15 (Quốc hội khóa XV thông qua ngày 16/6/2025) • Dữ liệu lưu tự động trên thiết bị của bạn.
+  </footer>
+
+  <!-- ==================== CUSTOM MODAL (RESET CONFIRM) ==================== -->
+  <div id="resetModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-900/60 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-2xl border border-navy-100 space-y-4">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center text-lg">⚠️</div>
+        <h3 class="text-base font-extrabold text-navy-900">Đặt lại toàn bộ tiến độ?</h3>
+      </div>
+      <p class="text-sm text-navy-600">Tất cả trạng thái "Đã thuộc / Cần ôn" và điểm trắc nghiệm đã lưu sẽ bị xóa. Bạn có chắc chắn muốn bắt đầu lại từ đầu không?</p>
+      <div class="flex justify-end gap-2 pt-2">
+        <button onclick="closeResetModal()" class="px-4 py-2 rounded-xl bg-navy-50 hover:bg-navy-100 text-navy-700 text-sm font-semibold transition">Hủy bỏ</button>
+        <button onclick="confirmResetProgress()" class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-sm font-semibold transition">Xác nhận đặt lại</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden px-4 py-3 rounded-xl bg-navy-900 text-white text-xs sm:text-sm font-semibold shadow-xl border border-navy-700 transition-all"></div>
+
+  <!-- ==================== JAVASCRIPT DATA & LOGIC ==================== -->
+  <script>
+    // =========================================================================
+    // 1. DỮ LIỆU 9 CHƯƠNG & 42 ĐIỀU LUẬT NHÀ GIÁO 2025 (LUẬT SỐ 73/2025/QH15)
+    //    Từ khóa nằm trong cặp [[...]] sẽ được dùng cho chế độ Che từ khóa (Cloze)
+    // =========================================================================
+    const CHAPTERS = [
+      { id: 1, roman: 'I', title: 'Những quy định chung', range: 'Điều 1 – 6', color: 'bg-blue-50 border-blue-200 text-blue-900' },
+      { id: 2, roman: 'II', title: 'Hoạt động nghề nghiệp, quyền và nghĩa vụ của nhà giáo', range: 'Điều 7 – 11', color: 'bg-indigo-50 border-indigo-200 text-indigo-900' },
+      { id: 3, roman: 'III', title: 'Chức danh, chuẩn nghề nghiệp nhà giáo', range: 'Điều 12 – 13', color: 'bg-violet-50 border-violet-200 text-violet-900' },
+      { id: 4, roman: 'IV', title: 'Tuyển dụng, sử dụng nhà giáo', range: 'Điều 14 – 22', color: 'bg-emerald-50 border-emerald-200 text-emerald-900' },
+      { id: 5, roman: 'V', title: 'Chính sách tiền lương, đãi ngộ đối với nhà giáo', range: 'Điều 23 – 27', color: 'bg-amber-50 border-amber-200 text-amber-900' },
+      { id: 6, roman: 'VI', title: 'Đào tạo, bồi dưỡng và hợp tác quốc tế đối với nhà giáo', range: 'Điều 28 – 31', color: 'bg-cyan-50 border-cyan-200 text-cyan-900' },
+      { id: 7, roman: 'VII', title: 'Tôn vinh, khen thưởng, kỷ luật và xử lý vi phạm', range: 'Điều 32 – 37', color: 'bg-rose-50 border-rose-200 text-rose-900' },
+      { id: 8, roman: 'VIII', title: 'Quản lý nhà giáo', range: 'Điều 38 – 39', color: 'bg-slate-100 border-slate-300 text-slate-900' },
+      { id: 9, roman: 'IX', title: 'Điều khoản thi hành', range: 'Điều 40 – 42', color: 'bg-teal-50 border-teal-200 text-teal-900' },
+    ];
+
+    const ARTICLES = [
+      // CHƯƠNG I (1-6)
+      {
+        id: 1, chapter: 1, title: 'Phạm vi điều chỉnh',
+        tip: 'Nhớ 7 mảng lớn tương ứng với tên các Chương II → VIII của Luật.',
+        items: [
+          'Quy định về [[hoạt động nghề nghiệp]], [[quyền và nghĩa vụ]] của nhà giáo; [[chức danh, chuẩn nghề nghiệp]]; [[tuyển dụng, sử dụng]]; [[chính sách tiền lương, đãi ngộ]]; [[đào tạo, bồi dưỡng và hợp tác quốc tế]]; [[tôn vinh, khen thưởng và xử lý vi phạm]]; [[quản lý nhà giáo]].'
+        ]
+      },
+      {
+        id: 2, chapter: 1, title: 'Đối tượng áp dụng',
+        tip: '3 nhóm: (1) Nhà giáo; (2) Cơ quan quản lý & cơ sở GD; (3) Tổ chức, cá nhân liên quan.',
+        items: [
+          '1. [[Nhà giáo được tuyển dụng]] làm nhiệm vụ giảng dạy, giáo dục trong cơ sở giáo dục thuộc hệ thống giáo dục quốc dân.',
+          '2. [[Cơ quan quản lý nhà nước về giáo dục]], cơ quan quản lý giáo dục, [[cơ sở giáo dục]] thuộc hệ thống giáo dục quốc dân.',
+          '3. [[Tổ chức, cá nhân có liên quan]] đến hoạt động nghề nghiệp của nhà giáo.'
+        ]
+      },
+      {
+        id: 3, chapter: 1, title: 'Vị trí, vai trò của nhà giáo',
+        tip: 'Khoản 1: Vị trí (nòng cốt, tôn trọng, bảo vệ, tôn vinh). Khoản 2: Vai trò (quyết định chất lượng).',
+        items: [
+          '1. Nhà giáo là [[lực lượng nòng cốt]] của ngành giáo dục, có vị thế quan trọng trong xã hội, được [[tôn trọng, bảo vệ, tôn vinh]].',
+          '2. Nhà giáo có [[vai trò quyết định]] trong việc bảo đảm chất lượng giáo dục; vai trò quan trọng xây dựng [[nguồn nhân lực]], [[xã hội học tập]], [[xã hội số]] và nền văn hóa tiên tiến, đậm đà bản sắc dân tộc.'
+        ]
+      },
+      {
+        id: 4, chapter: 1, title: 'Giải thích từ ngữ',
+        tip: '9 khái niệm: 1-2 (GV/GViên), 3-4 (Cơ quan/Ngoài công lập), 5-7 (Cán bộ QL/Người đứng đầu), 8-9 (Điều động/Thuyên chuyển).',
+        items: [
+          '1. [[Giáo viên]]: dạy mầm non, phổ thông, GDTX, dự bị đại học, giáo dục đặc biệt cho người khuyết tật; dạy trình độ [[sơ cấp, trung cấp]] trong GDNN.',
+          '2. [[Giảng viên]]: dạy từ trình độ [[cao đẳng trở lên]]; đào tạo, bồi dưỡng trong trường của cơ quan nhà nước, tổ chức chính trị, lực lượng vũ trang nhân dân.',
+          '3. [[Cơ quan quản lý giáo dục]]: cơ quan chuyên môn về giáo dục hoặc đơn vị giúp cơ quan quản lý nhà nước các cấp về giáo dục.',
+          '4. [[Cơ sở giáo dục ngoài công lập]]: cơ sở giáo dục [[dân lập, tư thục]] thuộc hệ thống giáo dục quốc dân.',
+          '5. [[Cán bộ quản lý giáo dục]]: người thực hiện nhiệm vụ quản lý nhà nước về GD&ĐT trong cơ quan quản lý giáo dục.',
+          '6. [[Người đứng đầu cơ sở giáo dục]]: [[hiệu trưởng, giám đốc]] chịu trách nhiệm quản lý, điều hành hoạt động của cơ sở giáo dục.',
+          '7. [[Cán bộ quản lý cơ sở giáo dục]]: người giữ chức vụ quản lý, điều hành một hoặc một số công việc trong cơ sở giáo dục.',
+          '8. [[Điều động nhà giáo]]: chuyển nhà giáo công lập sang cơ sở công lập khác hoặc cơ quan QLGD [[theo yêu cầu của cấp có thẩm quyền]].',
+          '9. [[Thuyên chuyển nhà giáo]]: chuyển nhà giáo công lập sang cơ sở công lập khác hoặc cơ quan, đơn vị khác [[theo nguyện vọng cá nhân]].'
+        ]
+      },
+      {
+        id: 5, chapter: 1, title: 'Nguyên tắc quản lý và phát triển nhà giáo',
+        tip: '6 nguyên tắc: Đảng/Pháp luật - Chuẩn hóa - Bình đẳng giới - Tự chủ chuyên môn - Phân cấp - Tự chủ gắn giải trình.',
+        items: [
+          '1. Bảo đảm phù hợp với [[chủ trương, đường lối của Đảng]], chính sách, pháp luật của Nhà nước.',
+          '2. Thực hiện [[chuẩn hóa, nâng cao chất lượng]] đội ngũ nhà giáo.',
+          '3. Thực hiện [[bình đẳng giới]].',
+          '4. Tôn trọng và bảo đảm [[quyền tự chủ, sáng tạo]] trong hoạt động chuyên môn của nhà giáo.',
+          '5. Thực hiện [[phân quyền, phân cấp]]; có sự phối hợp giữa các cơ quan quản lý nhà nước.',
+          '6. Bảo đảm [[quyền tự chủ gắn với trách nhiệm giải trình]] của cơ sở giáo dục.'
+        ]
+      },
+      {
+        id: 6, chapter: 1, title: 'Chính sách của Nhà nước về xây dựng và phát triển đội ngũ nhà giáo',
+        tip: '9 chính sách: Chủ đạo - Thu hút người tài - Thu hút vùng ĐBKK - Bảo vệ uy tín - Ưu tiên lương - Đổi mới - Bồi dưỡng liên tục - Hợp tác quốc tế - Xã hội hóa.',
+        items: [
+          '1. Nhà nước giữ [[vai trò chủ đạo]]; bảo đảm số lượng, cơ cấu và chất lượng đội ngũ nhà giáo.',
+          '2. [[Thu hút, trọng dụng]] người có trình độ cao, tài năng, năng khiếu đặc biệt, kỹ năng nghề cao.',
+          '3. Thu hút nhà giáo giảng dạy ở [[vùng DTTS, miền núi, biên giới, hải đảo và vùng ĐBKK]].',
+          '4. [[Bảo vệ uy tín, danh dự, nhân phẩm]] của nhà giáo trong hoạt động nghề nghiệp.',
+          '5. [[Ưu tiên về tiền lương, chế độ đãi ngộ]] đối với nhà giáo.',
+          '6. Khuyến khích nhà giáo [[đổi mới, sáng tạo]] trong hoạt động nghề nghiệp.',
+          '7. Hỗ trợ [[đào tạo, bồi dưỡng phát triển nghề nghiệp liên tục]].',
+          '8. Khuyến khích, tạo điều kiện [[hợp tác, trao đổi học thuật quốc tế]] (nhà giáo VN ra nước ngoài và nhà giáo/nhà khoa học nước ngoài, kiều bào về VN).',
+          '9. [[Huy động các nguồn lực xã hội]] cho việc xây dựng và phát triển đội ngũ nhà giáo.'
+        ]
+      },
+
+      // CHƯƠNG II (7-11)
+      {
+        id: 7, chapter: 2, title: 'Hoạt động nghề nghiệp của nhà giáo',
+        tip: 'Khoản 2 có 5 nội dung (a-đ): Giảng dạy - Học tập - NCKH - Cộng đồng - Khác. Khoản 4 chia 6 nhóm cấp học (a-e).',
+        items: [
+          '1. Là hoạt động có tính [[chuyên nghiệp, đổi mới, sáng tạo]], giúp người học phát triển toàn diện phẩm chất, năng lực thông qua giảng dạy, giáo dục và [[nêu gương]].',
+          '2. Nội dung hoạt động nghề nghiệp:',
+          '   a) [[Chuẩn bị và tổ chức giảng dạy]], giáo dục, đánh giá đối với người học;',
+          '   b) [[Học tập, bồi dưỡng]];',
+          '   c) [[Nghiên cứu khoa học]];',
+          '   d) [[Phục vụ cộng đồng]];',
+          '   đ) Hoạt động chuyên môn khác.',
+          '3. Điểm a và điểm b khoản 2 được thực hiện theo [[năm học hoặc khóa học]].',
+          '4. Nhiệm vụ theo cấp học, trình độ đào tạo:',
+          '   a) [[Mầm non]]: nuôi dưỡng, chăm sóc, giáo dục, bảo vệ trẻ em;',
+          '   b) [[Tiểu học, THCS, THPT, dự bị ĐH]]: giảng dạy, giáo dục theo chương trình phổ thông/dự bị đại học;',
+          '   c) [[GDTX]]: giảng dạy, giáo dục theo chương trình GDTX;',
+          '   d) [[GDNN]]: giảng dạy, hướng dẫn sơ cấp, trung cấp, cao đẳng, nghề khác và [[NCKH]];',
+          '   đ) [[Đại học]]: giảng dạy, hướng dẫn chương trình đại học và [[NCKH]];',
+          '   e) [[Trường cơ quan nhà nước, tổ chức chính trị, LLVT]]: giảng dạy, hướng dẫn theo chương trình đào tạo, bồi dưỡng.'
+        ]
+      },
+      {
+        id: 8, chapter: 2, title: 'Quyền của nhà giáo',
+        tip: 'Khoản 1: Công lập (Luật Viên chức), Ngoài công lập (Luật Lao động). Khoản 2 có 6 quyền (a-e), nổi bật: tham gia điều hành doanh nghiệp của ĐH & nghỉ hè.',
+        items: [
+          '1. Công lập thực hiện quyền theo [[pháp luật về viên chức]]; ngoài công lập theo [[pháp luật về lao động]] và luật liên quan.',
+          '2. Các quyền bổ sung:',
+          '   a) Giảng dạy phù hợp chuyên môn; [[chủ động phân phối thời lượng]], sắp xếp nội dung, chọn học liệu; nhận xét, đánh giá, tham gia khen thưởng/kỷ luật người học;',
+          '   b) [[Nghiên cứu khoa học]], chuyển giao sản phẩm, hưởng ưu đãi; tham gia [[quản lý, điều hành doanh nghiệp do cơ sở GDĐH thành lập]] về khoa học, đổi mới sáng tạo, chuyển giao công nghệ;',
+          '   c) Được [[tôn trọng, bảo vệ uy tín, danh dự, nhân phẩm]]; đối xử bình đẳng;',
+          '   d) Được [[nghỉ hè]] và các ngày nghỉ khác theo quy định;',
+          '   đ) Được [[đào tạo, bồi dưỡng]] nâng cao trình độ;',
+          '   e) Được tham gia giảng dạy, NCKH tại [[cơ quan, tổ chức, đơn vị khác]] theo quy định.'
+        ]
+      },
+      {
+        id: 9, chapter: 2, title: 'Nghĩa vụ của nhà giáo',
+        tip: 'Khoản 2 có 6 nghĩa vụ (a-e): Đúng mục tiêu - Liêm chính học thuật - Bồi dưỡng năng khiếu - Công bằng với người học - NCKH & Công nghệ mới - Môi trường an toàn.',
+        items: [
+          '1. Công lập theo [[pháp luật về viên chức]]; ngoài công lập theo [[pháp luật về lao động]].',
+          '2. Các nghĩa vụ bổ sung:',
+          '   a) Giảng dạy đúng mục tiêu, nguyên lý; thực hiện [[đầy đủ và có chất lượng]] chương trình giáo dục;',
+          '   b) Giữ gìn phẩm chất, đạo đức; mẫu mực, nêu gương; bảo đảm [[liêm chính học thuật]];',
+          '   c) Phát huy phẩm chất, năng lực và [[phát hiện, bồi dưỡng năng khiếu]] của người học;',
+          '   d) Tôn trọng, đối xử công bằng, [[bảo vệ quyền, lợi ích hợp pháp]] của người học;',
+          '   đ) Thực hiện NCKH, áp dụng khoa học giáo dục; cập nhật kỹ năng thực hành, [[tiếp cận công nghệ mới]];',
+          '   e) Xây dựng môi trường giáo dục [[an toàn, dân chủ, đổi mới, sáng tạo]].'
+        ]
+      },
+      {
+        id: 10, chapter: 2, title: 'Quy định về đạo đức nhà giáo',
+        tip: '4 mối quan hệ ứng xử (Người học - Đồng nghiệp - Gia đình - Cộng đồng). Bộ trưởng Bộ GD&ĐT ban hành.',
+        items: [
+          '1. Gồm các [[quy tắc ứng xử]] của nhà giáo trong mối quan hệ với [[người học, đồng nghiệp, gia đình người học và cộng đồng]].',
+          '2. [[Bộ trưởng Bộ Giáo dục và Đào tạo]] ban hành quy tắc ứng xử của nhà giáo.'
+        ]
+      },
+      {
+        id: 11, chapter: 2, title: 'Những việc không được làm',
+        tip: 'Khoản 2 (Nhà giáo cấm 5 việc: Phân biệt - Gian lận - Ép học thêm - Ép nộp tiền - Lợi dụng). Khoản 3 (Xã hội cấm 3 việc với nhà giáo: Cắt chế độ - Đăng tin quy kết khi chưa có kết luận).',
+        items: [
+          '1. Công lập không làm việc viên chức không được làm; ngoài công lập không thực hiện hành vi bị nghiêm cấm theo [[pháp luật về lao động]].',
+          '2. Nhà giáo không được làm:',
+          '   a) [[Phân biệt đối xử]] giữa những người học dưới mọi hình thức;',
+          '   b) [[Gian lận, cố ý làm sai lệch kết quả]] trong tuyển sinh, đánh giá người học;',
+          '   c) [[Ép buộc người học tham gia học thêm]] dưới mọi hình thức;',
+          '   d) [[Ép buộc người học nộp tiền hoặc hiện vật]] ngoài quy định của pháp luật;',
+          '   đ) [[Lợi dụng chức danh]] nhà giáo và hoạt động nghề nghiệp để vi phạm pháp luật.',
+          '3. Tổ chức, cá nhân không được làm đối với nhà giáo:',
+          '   a) [[Không thực hiện đầy đủ chế độ, chính sách]] đối với nhà giáo;',
+          '   b) [[Đăng tải, phát tán thông tin mang tính quy kết]] về trách nhiệm nhà giáo trong hoạt động nghề nghiệp [[khi chưa có kết luận của cơ quan có thẩm quyền]];',
+          '   c) Các việc không được làm khác theo quy định của pháp luật.'
+        ]
+      },
+
+      // CHƯƠNG III (12-13)
+      {
+        id: 12, chapter: 3, title: 'Chức danh nhà giáo',
+        tip: 'Chức danh thể hiện trình độ/năng lực. Bộ GD&ĐT quy định tương đương; Chính phủ quy định chi tiết K1,2,3.',
+        items: [
+          '1. Là tên gọi thể hiện [[trình độ, năng lực chuyên môn, nghiệp vụ]] trong từng cấp học, trình độ đào tạo.',
+          '2. Xác định theo yêu cầu hoạt động nghề nghiệp trong từng cấp học, trình độ đào tạo.',
+          '3. Việc [[bổ nhiệm, thay đổi chức danh]] thực hiện phù hợp với cơ sở giáo dục trong hệ thống giáo dục quốc dân.',
+          '4. [[Bộ trưởng Bộ GD&ĐT]] quy định việc xác định [[tương đương chức danh]].',
+          '5. [[Chính phủ]] quy định chi tiết các khoản 1, 2 và 3.'
+        ]
+      },
+      {
+        id: 13, chapter: 3, title: 'Chuẩn nghề nghiệp nhà giáo',
+        tip: '3 tiêu chuẩn (Đạo đức - Trình độ - Năng lực). Áp dụng THỐNG NHẤT công lập & ngoài công lập.',
+        items: [
+          '1. Hệ thống tiêu chuẩn theo từng chức danh gồm: [[đạo đức nhà giáo]]; [[trình độ đào tạo, bồi dưỡng]]; [[năng lực chuyên môn, nghiệp vụ]].',
+          '2. Áp dụng [[thống nhất]] đối với nhà giáo trong cơ sở giáo dục [[công lập và ngoài công lập]].',
+          '3. Cơ quan QLGD, cơ sở GD sử dụng trong [[tuyển dụng, bố trí, đánh giá, đào tạo, bồi dưỡng]] và xây dựng chính sách.',
+          '4. Nhà giáo sử dụng để [[tự đánh giá]] và xây dựng kế hoạch rèn luyện, phát triển nghề nghiệp liên tục.',
+          '5. [[Bộ trưởng Bộ GD&ĐT]] quy định chi tiết (trừ khoản 6).',
+          '6. [[Bộ trưởng Bộ Công an, Bộ trưởng Bộ Quốc phòng]] quy định chi tiết thuộc thẩm quyền quản lý.'
+        ]
+      },
+
+      // CHƯƠNG IV (14-22)
+      {
+        id: 14, chapter: 4, title: 'Tuyển dụng nhà giáo',
+        tip: 'Điểm mới cực quan trọng: Thi tuyển hoặc xét tuyển BẮT BUỘC có thực hành sư phạm. 3 nhóm cấm dự tuyển.',
+        items: [
+          '1. Nội dung & phương thức:',
+          '   a) Nội dung căn cứ vào [[chuẩn nghề nghiệp nhà giáo]];',
+          '   b) Phương thức: thi tuyển hoặc xét tuyển, trong đó [[phải có thực hành sư phạm]].',
+          '2. Thẩm quyền tuyển dụng:',
+          '   a) GDNN công lập, ĐH công lập: [[người đứng đầu cơ sở giáo dục]] thực hiện;',
+          '   b) Ngoài công lập: [[người đứng đầu cơ sở giáo dục]] thực hiện theo quy chế;',
+          '   c) Trường lực lượng vũ trang: theo Bộ trưởng Bộ Quốc phòng, Bộ Công an;',
+          '   d) Cơ sở giáo dục khác: theo quy định của [[Bộ trưởng Bộ GD&ĐT]].',
+          '3. Đối tượng ưu tiên:',
+          '   a) Người [[đã làm nhiệm vụ giảng dạy, giáo dục]] tại vị trí phù hợp;',
+          '   b) GDNN: người có [[kỹ năng nghề cao, kinh nghiệm thực tế]] sản xuất, kinh doanh, dịch vụ;',
+          '   c) Ưu tiên khác theo pháp luật.',
+          '4. Không được đăng ký tuyển dụng:',
+          '   a) [[Mất/hạn chế năng lực hành vi dân sự]], khó khăn nhận thức/làm chủ hành vi;',
+          '   b) Đang bị truy cứu TNHS, chấp hành án hình sự, đưa vào cơ sở cai nghiện/giáo dục bắt buộc;',
+          '   c) Đã có [[tiền án]] về tội xâm phạm [[an ninh quốc gia]] hoặc xâm phạm [[tính mạng, sức khỏe, nhân phẩm, danh dự]] con người.',
+          '5. Hợp đồng gồm [[hợp đồng làm việc]] (luật viên chức) và [[hợp đồng lao động]] (luật lao động).',
+          '6. Chính phủ quy định chi tiết và quy định tuyển dụng [[nhà giáo là người nước ngoài]].'
+        ]
+      },
+      {
+        id: 15, chapter: 4, title: 'Tiếp nhận nhà giáo trong cơ sở giáo dục công lập',
+        tip: 'Áp dụng cho viên chức & đối tượng thu hút trọng dụng (Điều 25) qua kiểm tra, sát hạch.',
+        items: [
+          '1. Đối tượng: trường hợp tiếp nhận làm viên chức theo luật viên chức và [[đối tượng hưởng chính sách thu hút, trọng dụng tại Điều 25]].',
+          '2. Cơ quan có thẩm quyền kiểm tra điều kiện, tiêu chuẩn và tổ chức [[kiểm tra, sát hạch]].',
+          '3. Người đứng đầu cơ quan có thẩm quyền tuyển dụng [[quyết định tiếp nhận]] căn cứ kết quả sát hạch.',
+          '4. Chính phủ quy định chi tiết điều kiện, trình tự, thủ tục.'
+        ]
+      },
+      {
+        id: 16, chapter: 4, title: 'Chế độ làm việc của nhà giáo',
+        tip: 'Gồm thời gian làm việc (hoạt động nghề nghiệp tại K2 Đ7) + nghỉ hè hằng năm + ngày nghỉ khác.',
+        items: [
+          '1. Bao gồm [[thời gian làm việc]], [[thời gian nghỉ hè hằng năm]] và các ngày nghỉ khác.',
+          '2. Thời gian làm việc là thời gian thực hiện hoạt động nghề nghiệp quy định tại [[khoản 2 Điều 7]].',
+          '3. Thời gian nghỉ hè và ngày nghỉ khác bố trí phù hợp cấp học, trình độ, loại hình cơ sở theo quy định của [[Chính phủ]].',
+          '4. [[Bộ trưởng Bộ GD&ĐT]] quy định chi tiết (trừ khoản 5).',
+          '5. Bộ trưởng Bộ Công an, Bộ Quốc phòng quy định chi tiết thuộc thẩm quyền.'
+        ]
+      },
+      {
+        id: 17, chapter: 4, title: 'Điều động nhà giáo',
+        tip: '4 trường hợp điều động; 2 nguyên tắc; Không điều động nữ mang thai/nuôi con < 36 tháng (trừ tự nguyện).',
+        items: [
+          '1. Các trường hợp điều động:',
+          '   a) [[Sắp xếp lại cơ sở giáo dục]] hoặc giải quyết tình trạng [[thừa, thiếu nhà giáo]];',
+          '   b) Giải quyết chính sách sau khi [[kết thúc thời gian điều động]] đến vùng DTTS, miền núi, biên giới, hải đảo, vùng ĐBKK;',
+          '   c) [[Hỗ trợ nâng cao chất lượng]] giảng dạy, giáo dục, quản lý;',
+          '   d) Theo yêu cầu, nhiệm vụ chuyên môn của cơ quan quản lý giáo dục.',
+          '2. Nguyên tắc: a) Đáp ứng yêu cầu vị trí việc làm mới; b) [[Công khai, minh bạch, khách quan]], đúng pháp luật.',
+          '3. Không thực hiện điều động:',
+          '   a) Nhà giáo nữ đang [[mang thai hoặc nuôi con dưới 36 tháng tuổi]]; hoàn cảnh đặc biệt khó khăn; có vợ/chồng đang công tác vùng DTTS, miền núi, biên giới, hải đảo, ĐBKK ([[vẫn điều động nếu tự nguyện]]);',
+          '   b) Trường hợp chưa chuyển đổi vị trí theo pháp luật về [[phòng, chống tham nhũng]].',
+          '4. Chính phủ quy định chi tiết thẩm quyền, đối tượng và việc [[bảo lưu chế độ, chính sách]].'
+        ]
+      },
+      {
+        id: 18, chapter: 4, title: 'Biệt phái nhà giáo',
+        tip: 'Ngắn nhất Chương IV: Chỉ 1 câu — Công lập thực hiện theo pháp luật về viên chức.',
+        items: [
+          'Biệt phái nhà giáo trong cơ sở giáo dục công lập thực hiện theo quy định về [[biệt phái viên chức]] của [[pháp luật về viên chức]].'
+        ]
+      },
+      {
+        id: 19, chapter: 4, title: 'Thuyên chuyển nhà giáo',
+        tip: 'Cần đồng ý nơi đi + nơi đến. Cấm thuyên chuyển nếu chưa đủ 03 năm (trừ tự nguyện đến vùng ĐBKK).',
+        items: [
+          '1. Phải được sự [[đồng ý của nơi chuyển đi và nơi chuyển đến]]; có trách nhiệm báo cáo cơ quan quản lý.',
+          '2. Các trường hợp không được thuyên chuyển:',
+          '   a) Đang bị xem xét, xử lý [[kỷ luật]]; đang bị kiểm tra, xác minh, thanh tra, điều tra, truy tố, xét xử;',
+          '   b) [[Chưa đủ 03 năm công tác]] tính từ ngày được tuyển dụng (trừ trường hợp [[tự nguyện thuyên chuyển đến vùng DTTS, miền núi, biên giới, hải đảo, ĐBKK]]).',
+          '3. Nơi chuyển đi [[chấm dứt hợp đồng]]; nơi chuyển đến thực hiện [[nhận nhà giáo]].',
+          '4. Chính phủ quy định chi tiết.'
+        ]
+      },
+      {
+        id: 20, chapter: 4, title: 'Nhà giáo trong cơ sở giáo dục công lập dạy liên trường, liên cấp',
+        tip: 'Con số vàng: Từ 02 cơ sở GD / 02 cấp học / 02 trình độ đào tạo trở lên.',
+        items: [
+          '1. Phân công giảng dạy đồng thời từ [[02 cơ sở giáo dục trở lên]] (cùng/khác cấp); từ [[02 cấp học trở lên]] trong trường nhiều cấp; từ [[02 trình độ đào tạo trở lên]] trong cơ sở nhiều trình độ.',
+          '2. Căn cứ vào địa bàn, chuyên môn, nghiệp vụ, chế độ làm việc và [[bảo đảm chế độ, chính sách]].',
+          '3. Các cơ sở liên quan [[thống nhất bố trí, phân công]] và tạo điều kiện hoàn thành nhiệm vụ.',
+          '4. Chính phủ quy định chi tiết.'
+        ]
+      },
+      {
+        id: 21, chapter: 4, title: 'Nhà giáo giữ chức vụ cán bộ quản lý cơ sở giáo dục',
+        tip: 'Hưởng chế độ quản lý + nếu dạy đủ định mức thì hưởng thêm chế độ nhà giáo.',
+        items: [
+          '1. Phải đáp ứng [[tiêu chuẩn, điều kiện, năng lực, uy tín]] theo quy định của pháp luật.',
+          '2. Được hưởng chế độ, chính sách của [[chức vụ quản lý]]; nếu [[giảng dạy đủ định mức]] thì được hưởng thêm chế độ, chính sách của [[nhà giáo]].'
+        ]
+      },
+      {
+        id: 22, chapter: 4, title: 'Đánh giá đối với nhà giáo',
+        tip: 'Đánh giá định kỳ theo năm/năm học dựa trên Chuẩn nghề nghiệp nhà giáo.',
+        items: [
+          '1. Đánh giá [[định kỳ theo năm hoặc theo năm học]]; khi thay đổi vị trí, bổ nhiệm, miễn nhiệm, quy hoạch, đào tạo, khen thưởng, kỷ luật.',
+          '2. Nội dung đánh giá theo [[chuẩn nghề nghiệp nhà giáo]] và quy định pháp luật liên quan.',
+          '3. Quy trình: công lập theo [[pháp luật về viên chức]]; ngoài công lập theo [[quy định của cơ sở giáo dục]].',
+          '4. Chính phủ quy định chi tiết khoản 2.'
+        ]
+      },
+
+      // CHƯƠNG V (23-27)
+      {
+        id: 23, chapter: 5, title: 'Tiền lương và phụ cấp đối với nhà giáo',
+        tip: 'Điểm sáng nhất Luật: Lương nhà giáo công lập xếp CAO NHẤT trong thang bậc lương hành chính sự nghiệp!',
+        items: [
+          '1. Cơ sở giáo dục công lập:',
+          '   a) Lương của nhà giáo được [[xếp cao nhất trong hệ thống thang bậc lương hành chính sự nghiệp]];',
+          '   b) [[Phụ cấp ưu đãi nghề]] và phụ cấp khác theo tính chất công việc, theo vùng;',
+          '   c) Nhà giáo [[mầm non]]; [[vùng DTTS, miền núi, biên giới, hải đảo, ĐBKK]]; [[trường chuyên biệt]]; [[giáo dục hòa nhập]]; ngành nghề đặc thù được hưởng lương và phụ cấp [[cao hơn]] mức bình thường.',
+          '2. Ngoài công lập: thực hiện theo [[pháp luật về lao động]].',
+          '3. Nếu ngành, nghề có chế độ đặc thù trùng với chính sách nhà giáo thì chỉ được hưởng ở [[một mức cao nhất]].',
+          '4. Chính phủ quy định chi tiết.'
+        ]
+      },
+      {
+        id: 24, chapter: 5, title: 'Chính sách hỗ trợ nhà giáo',
+        tip: 'Khoản 1 (5 hỗ trợ chung: Trợ cấp - Đào tạo - Sức khỏe - Phụ cấp lưu động - Khác). Khoản 2 (Hỗ trợ nhà công vụ/tiền thuê nhà & tàu xe cho vùng ĐBKK).',
+        items: [
+          '1. Chính sách hỗ trợ chung:',
+          '   a) Trợ cấp theo tính chất công việc, theo vùng;',
+          '   b) Hỗ trợ [[đào tạo, bồi dưỡng]];',
+          '   c) Hỗ trợ [[chăm sóc sức khỏe định kỳ]], chăm sóc sức khỏe nghề nghiệp;',
+          '   d) [[Phụ cấp lưu động]] cho xóa mù chữ, phổ cập, biệt phái, dạy tăng cường, liên trường, điểm trường;',
+          '   đ) Hỗ trợ khác theo luật viên chức, luật lao động.',
+          '2. Hỗ trợ thêm (vùng ĐBKK, trường chuyên biệt, hòa nhập, dạy tiếng DTTS, tăng cường tiếng Việt, môn năng khiếu, nghệ thuật):',
+          '   a) Thuê [[nhà ở công vụ]] / chỗ ở tập thể tại vùng ĐBKK; nếu không bố trí được thì [[hỗ trợ tiền thuê nhà]];',
+          '   b) Hỗ trợ thanh toán [[tiền tàu xe]] tại vùng ĐBKK;',
+          '   c) Chế độ phụ cấp, trợ cấp theo đối tượng.',
+          '3. Địa phương, cơ sở GD có chính sách hỗ trợ thêm phù hợp thực tiễn và nguồn tài chính.',
+          '4. Chính phủ quy định chi tiết.'
+        ]
+      },
+      {
+        id: 25, chapter: 5, title: 'Chính sách thu hút, trọng dụng đối với nhà giáo',
+        tip: '3 đối tượng: (a) Người tài/kỹ năng nghề cao; (b) Đến vùng ĐBKK; (c) Lĩnh vực trọng yếu, thiết yếu.',
+        items: [
+          '1. Đối tượng hưởng:',
+          '   a) Người [[trình độ cao, tài năng, năng khiếu đặc biệt, kỹ năng nghề cao]];',
+          '   b) Người đến làm việc tại [[vùng DTTS, miền núi, biên giới, hải đảo, ĐBKK]];',
+          '   c) Giảng dạy, giáo dục, NCKH trong [[lĩnh vực trọng yếu, thiết yếu]].',
+          '2. Nội dung chính sách: ưu tiên [[tuyển dụng, tiếp nhận]]; tiền lương, phụ cấp; đào tạo, bồi dưỡng; quy hoạch, bổ nhiệm; điều kiện, trang thiết bị làm việc; phúc lợi.',
+          '3. Địa phương, cơ sở GD có chính sách thu hút, trọng dụng phù hợp thực tiễn và tài chính.',
+          '4. Chính phủ quy định chi tiết.'
+        ]
+      },
+      {
+        id: 26, chapter: 5, title: 'Chế độ nghỉ hưu đối với nhà giáo',
+        tip: 'Con số vàng: Giáo viên mầm non nghỉ hưu sớm tối đa 05 tuổi, đủ 15 năm BHXH không bị trừ tỷ lệ lương hưu!',
+        items: [
+          '1. Tuổi nghỉ hưu thực hiện theo [[Bộ luật Lao động]] (trừ khoản 2 và Điều 27).',
+          '2. Nhà giáo [[mầm non]] nếu có nguyện vọng có thể nghỉ hưu ở tuổi thấp hơn [[không quá 05 tuổi]]. Nếu có đủ [[15 năm đóng BHXH trở lên]] thì [[không giảm tỷ lệ phần trăm]] hưởng lương hưu.'
+        ]
+      },
+      {
+        id: 27, chapter: 5, title: 'Chế độ nghỉ hưu ở tuổi cao hơn đối với nhà giáo công lập',
+        tip: 'Bộ ba con số vàng: Tiến sĩ (+5), Phó giáo sư (+7), Giáo sư (+10). Không giữ chức vụ quản lý!',
+        items: [
+          '1. Đối tượng: nhà giáo có chức danh [[giáo sư, phó giáo sư]], trình độ [[tiến sĩ]] và nhà giáo ngành, lĩnh vực chuyên sâu đặc thù.',
+          '2. Điều kiện: cơ sở GD có nhu cầu; nhà giáo [[đủ sức khỏe, tự nguyện]] và đáp ứng tiêu chuẩn.',
+          '3. Thời gian nghỉ hưu ở tuổi cao hơn:',
+          '   a) Không quá [[05 tuổi]] đối với [[tiến sĩ]];',
+          '   b) Không quá [[07 tuổi]] đối với [[phó giáo sư]];',
+          '   c) Không quá [[10 tuổi]] đối với [[giáo sư]].',
+          '4. Trong thời gian này, nhà giáo [[không giữ chức vụ quản lý]].',
+          '5. Chính phủ quy định chi tiết.'
+        ]
+      },
+
+      // CHƯƠNG VI (28-31)
+      {
+        id: 28, chapter: 6, title: 'Trình độ chuẩn được đào tạo của nhà giáo',
+        tip: 'Thang trình độ: Mầm non (CĐSP) → Phổ thông (Cử nhân SP / Chuyên ngành + CC NVSP) → ĐH (Thạc sĩ) → Sau ĐH (Tiến sĩ).',
+        items: [
+          '1. Trình độ chuẩn (trừ khoản 2):',
+          '   a) Mầm non: [[cao đẳng sư phạm trở lên]];',
+          '   b) Tiểu học, THCS, THPT: [[cử nhân sư phạm trở lên]] phù hợp môn/cấp học, hoặc [[cử nhân chuyên ngành phù hợp + chứng chỉ nghiệp vụ sư phạm]];',
+          '   c) Đại học: [[thạc sĩ trở lên]]; sau đại học, hướng dẫn luận văn thạc sĩ, luận án tiến sĩ: [[tiến sĩ]];',
+          '   d) GDNN: theo [[Luật Giáo dục nghề nghiệp]].',
+          '2. Chính phủ quy định chuẩn với môn đặc thù, tiếng DTTS, sức khỏe, văn hóa, nghệ thuật, TDTT, trường cơ quan nhà nước, tổ chức chính trị, LLVT.',
+          '3. Chính phủ quy định [[lộ trình thực hiện]] với mầm non, tiểu học, THCS; Bộ trưởng Bộ GD&ĐT quy định sử dụng nhà giáo chưa đạt chuẩn trong lộ trình.'
+        ]
+      },
+      {
+        id: 29, chapter: 6, title: 'Đào tạo, bồi dưỡng nhà giáo',
+        tip: '4 chương trình đào tạo/bồi dưỡng (Đạt & nâng chuẩn - Chuẩn nghề nghiệp - Lãnh đạo quản lý - Thường xuyên). Nhà nước hỗ trợ kinh phí.',
+        items: [
+          '1. Chương trình đào tạo, bồi dưỡng:',
+          '   a) [[Đào tạo đáp ứng trình độ chuẩn]]; đào tạo nâng cao trình độ;',
+          '   b) [[Bồi dưỡng theo chuẩn nghề nghiệp]];',
+          '   c) Bồi dưỡng theo [[tiêu chuẩn, chức danh, chức vụ lãnh đạo, quản lý]];',
+          '   d) [[Bồi dưỡng thường xuyên]].',
+          '2. [[Nhà nước hỗ trợ kinh phí]] thực hiện các chương trình quy định tại khoản 1.',
+          '3. Chính phủ quy định chi tiết.'
+        ]
+      },
+      {
+        id: 30, chapter: 6, title: 'Trách nhiệm và quyền của nhà giáo khi tham gia đào tạo, bồi dưỡng',
+        tip: '5 trách nhiệm (Hoàn thành - Chấp hành - Tự học suốt đời - Góp ý - Vận dụng). 2 quyền (Thời gian tính công tác liên tục + Kinh phí).',
+        items: [
+          '1. Trách nhiệm:',
+          '   a) Tham gia đầy đủ và [[hoàn thành chương trình]];',
+          '   b) Chấp hành nội quy, quy chế;',
+          '   c) Có ý thức [[tự học, học tập suốt đời]], phát triển nghề nghiệp liên tục;',
+          '   d) Tham gia ý kiến về nội dung và tổ chức;',
+          '   đ) [[Vận dụng kết quả]] vào hoạt động nghề nghiệp.',
+          '2. Quyền:',
+          '   a) Tạo điều kiện về thời gian; thời gian đi học theo khoản 1 Điều 29 được [[tính vào thời gian công tác liên tục]];',
+          '   b) Được [[hỗ trợ kinh phí]] khi được cử đi học theo khoản 1 Điều 29.'
+        ]
+      },
+      {
+        id: 31, chapter: 6, title: 'Mục tiêu, nguyên tắc, nội dung, hình thức hợp tác quốc tế đối với nhà giáo',
+        tip: 'Mục tiêu (Chuẩn hóa, hiện đại hóa, hội nhập) - Nguyên tắc (Luật VN & Điều ước QT) - 2 chiều nội dung - 6 hình thức (a-e).',
+        items: [
+          '1. Mục tiêu: [[chuẩn hóa, hiện đại hóa, hội nhập quốc tế]]; khẳng định vị thế nhà giáo VN.',
+          '2. Nguyên tắc: tuân thủ [[pháp luật Việt Nam và điều ước quốc tế]] mà VN là thành viên.',
+          '3. Nội dung: a) Nhà giáo VN hợp tác với nước ngoài; b) Nhà giáo nước ngoài hợp tác với VN.',
+          '4. Hình thức:',
+          '   a) [[Trao đổi nhà giáo]] theo điều ước, thỏa thuận quốc tế;',
+          '   b) Đào tạo, bồi dưỡng ở nước ngoài từ ngân sách, tài trợ hoặc hợp tác liên trường;',
+          '   c) Nhận nhà giáo làm việc tại cơ sở GD theo [[dự án đầu tư nước ngoài]];',
+          '   d) Tham gia tổ chức giáo dục, [[hội nghề nghiệp]] khu vực/thế giới;',
+          '   đ) Tham dự diễn đàn, hội nghị, hội thảo quốc tế;',
+          '   e) Ra nước ngoài hoặc đến VN học tập, giảng dạy, NCKH theo hình thức [[tự túc hoặc hợp đồng]].',
+          '5. Chính phủ quy định chi tiết.'
+        ]
+      },
+
+      // CHƯƠNG VII (32-37)
+      {
+        id: 32, chapter: 7, title: 'Ngày Nhà giáo Việt Nam',
+        tip: 'Điều ngắn nhất toàn Luật: Ngày 20/11 hằng năm.',
+        items: [
+          'Ngày [[20 tháng 11]] hằng năm là ngày [[Nhà giáo Việt Nam]].'
+        ]
+      },
+      {
+        id: 33, chapter: 7, title: 'Phong tặng danh hiệu Nhà giáo nhân dân, Nhà giáo ưu tú',
+        tip: '3 nhóm được xét: Nhà giáo + Cán bộ quản lý giáo dục + Cán bộ quản lý cơ sở giáo dục.',
+        items: [
+          '[[Nhà giáo]], [[cán bộ quản lý giáo dục]], [[cán bộ quản lý cơ sở giáo dục]] đủ tiêu chuẩn theo quy định pháp luật được Nhà nước phong tặng danh hiệu [[Nhà giáo nhân dân]], [[Nhà giáo ưu tú]].'
+        ]
+      },
+      {
+        id: 34, chapter: 7, title: 'Khen thưởng đối với nhà giáo và cơ quan, tổ chức, cá nhân có nhiều đóng góp',
+        tip: 'K1: Theo Luật Thi đua, khen thưởng. K2: Hình thức tôn vinh riêng của địa phương, cơ sở GD.',
+        items: [
+          '1. Thực hiện theo quy định của [[Luật Thi đua, khen thưởng]] đối với nhà giáo và cơ quan, tổ chức, cá nhân có nhiều đóng góp.',
+          '2. Địa phương, cơ sở giáo dục có thêm các hình thức [[tôn vinh, khen thưởng]] phù hợp điều kiện thực tế.'
+        ]
+      },
+      {
+        id: 35, chapter: 7, title: 'Xử lý kỷ luật đối với nhà giáo',
+        tip: 'K1 (Viên chức công lập), K2 (HĐLĐ công lập & ngoài công lập), K3 (Không ảnh hưởng người học, bảo đảm tính nhân văn).',
+        items: [
+          '1. Nhà giáo là viên chức công lập: theo [[pháp luật về viên chức]].',
+          '2. Nhà giáo làm việc theo hợp đồng lao động (công lập & ngoài công lập): theo [[pháp luật về lao động]] và quy chế cơ sở GD.',
+          '3. [[Không được làm ảnh hưởng đến hoạt động học tập]] của người học; quá trình xử lý phải bảo đảm [[tính nhân văn]], bảo vệ hình ảnh, uy tín của nhà giáo.'
+        ]
+      },
+      {
+        id: 36, chapter: 7, title: 'Tạm đình chỉ giảng dạy',
+        tip: 'Áp dụng trong thời hạn xem xét kỷ luật nếu gây khó khăn cho xử lý hoặc ảnh hưởng uy tín/tâm lý người học.',
+        items: [
+          '1. Trong thời hạn xem xét kỷ luật, [[người đứng đầu cơ sở giáo dục]] (hoặc [[cấp có thẩm quyền bổ nhiệm]] nếu người đứng đầu vi phạm) quyết định tạm đình chỉ nếu tiếp tục dạy gây khó khăn cho xử lý kỷ luật hoặc ảnh hưởng [[uy tín nhà giáo và tâm lý người học]].',
+          '2. Công lập: thời gian và tiền lương tạm đình chỉ theo [[pháp luật về viên chức]].',
+          '3. Ngoài công lập: thời gian và tiền lương tạm đình chỉ theo [[pháp luật về lao động]].'
+        ]
+      },
+      {
+        id: 37, chapter: 7, title: 'Xử lý vi phạm đối với hành vi xâm phạm uy tín, danh dự, nhân phẩm của nhà giáo',
+        tip: '3 mức xử lý (Kỷ luật - Hành chính - Hình sự) + Bồi thường. Xử lý nghiêm khắc nếu xảy ra trong trường hoặc đang làm nhiệm vụ.',
+        items: [
+          '1. Tùy tính chất, mức độ mà bị [[xử lý kỷ luật, xử phạt hành chính hoặc truy cứu trách nhiệm hình sự]]; nếu gây thiệt hại phải [[bồi thường]].',
+          '2. Hành vi diễn ra [[trong phạm vi cơ sở giáo dục]] hoặc [[khi nhà giáo thực hiện hoạt động nghề nghiệp]] phải [[xử lý nghiêm khắc]].'
+        ]
+      },
+
+      // CHƯƠNG VIII (38-39)
+      {
+        id: 38, chapter: 8, title: 'Quản lý nhà nước về nhà giáo',
+        tip: 'Chính phủ thống nhất quản lý → Bộ GD&ĐT làm cơ quan đầu mối (6 nhiệm vụ a-e) → Bộ/ngành/UBND phối hợp.',
+        items: [
+          '1. [[Chính phủ]] thống nhất quản lý nhà nước về nhà giáo.',
+          '2. [[Bộ Giáo dục và Đào tạo]] là [[cơ quan đầu mối]] chịu trách nhiệm trước Chính phủ:',
+          '   a) Xây dựng, trình/ban hành và tổ chức thực hiện văn bản quy phạm pháp luật;',
+          '   b) Chủ trì phối hợp xây dựng chiến lược, đề án, kế hoạch phát triển, [[tổng biên chế]];',
+          '   c) Phối hợp đề xuất phê duyệt [[số lượng biên chế]] nhà giáo công lập;',
+          '   d) Xây dựng, quản lý [[cơ sở dữ liệu, thống kê]] về nhà giáo;',
+          '   đ) [[Kiểm tra trách nhiệm]] quản lý nhà nước về nhà giáo;',
+          '   e) Nhiệm vụ khác theo pháp luật.',
+          '3. Bộ, cơ quan ngang Bộ, [[Ủy ban nhân dân các cấp]] thực hiện quản lý theo thẩm quyền.'
+        ]
+      },
+      {
+        id: 39, chapter: 8, title: 'Quản lý nhà giáo trong cơ sở giáo dục',
+        tip: '11 nội dung quản lý (a-l). Trường công lập tự chủ & ngoài công lập tự thực hiện; chưa tự chủ do cơ quan quản lý hoặc giao người đứng đầu.',
+        items: [
+          '1. Nội dung quản lý nhà giáo trong cơ sở giáo dục:',
+          '   a) Xây dựng kế hoạch phát triển, [[đề án vị trí việc làm]];',
+          '   b) Tuyển dụng theo thẩm quyền, ký/chấm dứt hợp đồng, thôi việc;',
+          '   c) Bổ nhiệm, thay đổi chức danh;',
+          '   d) Đánh giá nhà giáo;',
+          '   đ) Sắp xếp, bố trí, sử dụng;',
+          '   e) Tạm đình chỉ giảng dạy; khen thưởng, kỷ luật;',
+          '   g) Thực hiện tiền lương, đãi ngộ, hỗ trợ, thu hút, trọng dụng; đào tạo, bồi dưỡng;',
+          '   h) Quản lý dữ liệu, chế độ báo cáo;',
+          '   i) Tạo môi trường thuận lợi, an toàn;',
+          '   k) Kiểm tra nội bộ, giải quyết khiếu nại, tố cáo;',
+          '   l) Nội dung khác theo pháp luật.',
+          '2. Cơ sở công lập [[được giao quyền tự chủ]] và cơ sở [[ngoài công lập]] tự thực hiện khoản 1.',
+          '3. Cơ sở công lập [[chưa được giao quyền tự chủ]]: cơ quan có thẩm quyền thực hiện hoặc giao người đứng đầu thực hiện.'
+        ]
+      },
+
+      // CHƯƠNG IX (40-42)
+      {
+        id: 40, chapter: 9, title: 'Sửa đổi, bổ sung Điều 66 của Luật Bảo hiểm xã hội số 41/2024/QH15',
+        tip: 'Bổ sung khoản 3a để đồng bộ với Điều 26: Giáo viên mầm non nghỉ hưu sớm không bị trừ % lương hưu.',
+        items: [
+          'Bổ sung [[khoản 3a vào sau khoản 3 Điều 66]] Luật BHXH số 41/2024/QH15: Mức lương hưu hằng tháng của đối tượng tại [[khoản 2 Điều 26 Luật Nhà giáo]] (giáo viên mầm non nghỉ hưu sớm) [[không giảm tỷ lệ phần trăm]] hưởng lương hưu.'
+        ]
+      },
+      {
+        id: 41, chapter: 9, title: 'Hiệu lực thi hành',
+        tip: 'Ngày hiệu lực vàng: 01/01/2026.',
+        items: [
+          '1. Luật này có hiệu lực thi hành từ ngày [[01 tháng 01 năm 2026]].',
+          '2. Việc áp dụng đối với nhà giáo trong trường cơ quan nhà nước, tổ chức chính trị, lực lượng vũ trang do [[Chính phủ]] quy định.'
+        ]
+      },
+      {
+        id: 42, chapter: 9, title: 'Quy định chuyển tiếp',
+        tip: '2 ý cực hay hỏi: Đề án tuyển dụng/thăng hạng cũ tiếp tục 12 tháng; Vẫn hưởng phụ cấp thâm niên đến khi cải cách tiền lương.',
+        items: [
+          '1. Đề án, kế hoạch tuyển dụng, xét thăng hạng chức danh đã phê duyệt trước 01/01/2026 tiếp tục thực hiện trong thời hạn [[12 tháng]] kể từ ngày Luật có hiệu lực.',
+          '2. Nhà giáo tiếp tục hưởng [[phụ cấp thâm niên nhà giáo]] cho đến khi thực hiện [[cải cách chính sách tiền lương]] chung.'
+        ]
+      }
+    ];
+
+    // Bảng Con Số Vàng cho Tab 4
+    const GOLDEN_NUMBERS = [
+      { num: '73/2025/QH15', label: 'Số hiệu Luật Nhà giáo', desc: 'Quốc hội khóa XV, kỳ họp thứ 9 thông qua; Chủ tịch QH Trần Thanh Mẫn ký.' },
+      { num: '16/06/2025', label: 'Ngày thông qua Luật', desc: 'Ngày Quốc hội chính thức biểu quyết thông qua Luật Nhà giáo.' },
+      { num: '01/01/2026', label: 'Ngày có hiệu lực (Điều 41)', desc: 'Thời điểm Luật Nhà giáo chính thức có hiệu lực thi hành.' },
+      { num: '9 Chương / 42 Điều', label: 'Cấu trúc toàn bộ Luật', desc: 'Phân bổ số điều: 6 - 5 - 2 - 9 - 5 - 4 - 6 - 2 - 3.' },
+      { num: '20 / 11', label: 'Ngày Nhà giáo Việt Nam (Điều 32)', desc: 'Ngày tôn vinh nhà giáo hằng năm trên toàn quốc.' },
+      { num: '36 tháng', label: 'Miễn điều động nuôi con nhỏ (Điều 17)', desc: 'Không điều động nhà giáo nữ đang mang thai hoặc nuôi con dưới 36 tháng tuổi (trừ tự nguyện).' },
+      { num: '03 năm', label: 'Thời gian tối thiểu để thuyên chuyển (Điều 19)', desc: 'Không được thuyên chuyển nếu chưa đủ 03 năm công tác từ ngày tuyển dụng (trừ tự nguyện đến vùng ĐBKK).' },
+      { num: '02 trở lên', label: 'Dạy liên trường, liên cấp (Điều 20)', desc: 'Dạy đồng thời từ 02 cơ sở GD, 02 cấp học hoặc 02 trình độ đào tạo trở lên.' },
+      { num: '05 tuổi & 15 năm', label: 'Nghỉ hưu sớm Mầm non (Điều 26 & 40)', desc: 'GV mầm non được nghỉ hưu sớm tối đa 05 tuổi; đủ 15 năm BHXH không bị giảm % lương hưu.' },
+      { num: '05 / 07 / 10 tuổi', label: 'Nghỉ hưu ở tuổi cao hơn (Điều 27)', desc: 'Kéo dài tối đa 05 tuổi (Tiến sĩ), 07 tuổi (PGS), 10 tuổi (GS) và không giữ chức vụ quản lý.' },
+      { num: '12 tháng', label: 'Thời hạn chuyển tiếp (Điều 42)', desc: 'Đề án tuyển dụng, thăng hạng đã duyệt trước 01/01/2026 tiếp tục thực hiện trong 12 tháng.' },
+    ];
+
+    // Ngân hàng câu hỏi chuyên sâu (Con số, điều kiện, thẩm quyền, hành vi cấm)
+    const SPECIAL_QUIZ_BANK = [
+      {
+        chapter: 9, type: 'Mốc thời gian',
+        q: 'Luật Nhà giáo số 73/2025/QH15 có hiệu lực thi hành từ ngày nào?',
+        options: ['01/01/2026', '01/07/2025', '20/11/2025', '01/07/2026'],
+        answer: 0,
+        explain: 'Theo Khoản 1 Điều 41: Luật Nhà giáo có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026.'
+      },
+      {
+        chapter: 5, type: 'Chính sách tiền lương',
+        q: 'Theo Điều 23, tiền lương của nhà giáo trong cơ sở giáo dục công lập được xếp như thế nào?',
+        options: [
+          'Xếp cao nhất trong hệ thống thang bậc lương hành chính sự nghiệp',
+          'Xếp ngang bằng với công chức hành chính cùng trình độ',
+          'Xếp cao hơn 20% so với mức lương tối thiểu vùng',
+          'Do từng cơ sở giáo dục tự quyết định thang bậc lương'
+        ],
+        answer: 0,
+        explain: 'Khoản 1a Điều 23 quy định: Lương của nhà giáo được xếp cao nhất trong hệ thống thang bậc lương hành chính sự nghiệp.'
+      },
+      {
+        chapter: 5, type: 'Con số vàng',
+        q: 'Giáo viên mầm non có nguyện vọng có thể nghỉ hưu sớm hơn tối đa bao nhiêu tuổi và cần đủ bao nhiêu năm đóng BHXH để không bị trừ tỷ lệ lương hưu?',
+        options: [
+          'Không quá 05 tuổi và đủ 15 năm đóng BHXH trở lên',
+          'Không quá 05 tuổi và đủ 20 năm đóng BHXH trở lên',
+          'Không quá 03 tuổi và đủ 15 năm đóng BHXH trở lên',
+          'Không quá 07 tuổi và đủ 15 năm đóng BHXH trở lên'
+        ],
+        answer: 0,
+        explain: 'Khoản 2 Điều 26 & Điều 40: Nghỉ hưu thấp hơn không quá 05 tuổi; đủ 15 năm đóng BHXH trở lên thì không giảm tỷ lệ % hưởng lương hưu.'
+      },
+      {
+        chapter: 5, type: 'Con số vàng',
+        q: 'Theo Điều 27, thời gian nghỉ hưu ở tuổi cao hơn đối với Tiến sĩ, Phó giáo sư, Giáo sư lần lượt tối đa là bao nhiêu tuổi?',
+        options: [
+          'Tiến sĩ: 05 tuổi; Phó giáo sư: 07 tuổi; Giáo sư: 10 tuổi',
+          'Tiến sĩ: 03 tuổi; Phó giáo sư: 05 tuổi; Giáo sư: 07 tuổi',
+          'Tiến sĩ: 05 tuổi; Phó giáo sư: 08 tuổi; Giáo sư: 10 tuổi',
+          'Tiến sĩ: 05 tuổi; Phó giáo sư: 07 tuổi; Giáo sư: 12 tuổi'
+        ],
+        answer: 0,
+        explain: 'Khoản 3 Điều 27: Không quá 05 tuổi (Tiến sĩ), 07 tuổi (Phó giáo sư), 10 tuổi (Giáo sư) và không giữ chức vụ quản lý.'
+      },
+      {
+        chapter: 4, type: 'Tuyển dụng',
+        q: 'Theo Điều 14, phương thức tuyển dụng nhà giáo thông qua thi tuyển hoặc xét tuyển BẮT BUỘC phải có nội dung nào sau đây?',
+        options: [
+          'Thực hành sư phạm',
+          'Thi ngoại ngữ bậc 4',
+          'Phỏng vấn trực tiếp bằng tiếng Anh',
+          'Tập sự trước 06 tháng'
+        ],
+        answer: 0,
+        explain: 'Khoản 1b Điều 14 quy định: Phương thức tuyển dụng thông qua thi tuyển hoặc xét tuyển, trong đó phải có thực hành sư phạm.'
+      },
+      {
+        chapter: 4, type: 'Con số vàng',
+        q: 'Theo Điều 17, không thực hiện điều động nhà giáo nữ đang mang thai hoặc nuôi con dưới bao nhiêu tháng tuổi (trừ khi có nguyện vọng)?',
+        options: ['Dưới 36 tháng tuổi', 'Dưới 24 tháng tuổi', 'Dưới 12 tháng tuổi', 'Dưới 18 tháng tuổi'],
+        answer: 0,
+        explain: 'Khoản 3a Điều 17: Không thực hiện điều động nhà giáo nữ đang mang thai hoặc nuôi con dưới 36 tháng tuổi (trừ khi tự nguyện).'
+      },
+      {
+        chapter: 4, type: 'Con số vàng',
+        q: 'Theo Điều 19, nhà giáo chưa đủ bao nhiêu năm công tác kể từ ngày tuyển dụng thì KHÔNG được thuyên chuyển (trừ tự nguyện đến vùng ĐBKK)?',
+        options: ['Chưa đủ 03 năm', 'Chưa đủ 02 năm', 'Chưa đủ 05 năm', 'Chưa đủ 01 năm'],
+        answer: 0,
+        explain: 'Khoản 2b Điều 19: Không được thuyên chuyển khi chưa đủ 03 năm công tác tính từ ngày được tuyển dụng (trừ tự nguyện đến vùng ĐBKK).'
+      },
+      {
+        chapter: 2, type: 'Hành vi bị cấm',
+        q: 'Theo Khoản 3 Điều 11, tổ chức, cá nhân KHÔNG được làm việc nào sau đây đối với nhà giáo?',
+        options: [
+          'Đăng tải, phát tán thông tin mang tính quy kết trách nhiệm nhà giáo khi chưa có kết luận của cơ quan có thẩm quyền',
+          'Góp ý kiến về phương pháp giảng dạy tại cuộc họp phụ huynh',
+          'Đề nghị nhà trường kiểm tra lại bài thi của học sinh',
+          'Phản ánh với cơ quan quản lý giáo dục khi phát hiện sai phạm'
+        ],
+        answer: 0,
+        explain: 'Khoản 3b Điều 11 nghiêm cấm đăng tải, phát tán thông tin mang tính quy kết về trách nhiệm nhà giáo khi chưa có kết luận của cơ quan có thẩm quyền.'
+      },
+      {
+        chapter: 6, type: 'Trình độ chuẩn',
+        q: 'Theo Điều 28, trình độ chuẩn được đào tạo của giáo viên mầm non là gì?',
+        options: [
+          'Bằng tốt nghiệp cao đẳng sư phạm trở lên',
+          'Bằng tốt nghiệp trung cấp sư phạm trở lên',
+          'Bằng cử nhân sư phạm trở lên',
+          'Bằng cao đẳng chuyên ngành bất kỳ'
+        ],
+        answer: 0,
+        explain: 'Khoản 1a Điều 28: Có bằng tốt nghiệp cao đẳng sư phạm trở lên đối với giáo viên mầm non.'
+      },
+      {
+        chapter: 6, type: 'Trình độ chuẩn',
+        q: 'Theo Điều 28, nhà giáo giảng dạy trình độ đại học cần có trình độ chuẩn nào?',
+        options: [
+          'Bằng thạc sĩ trở lên',
+          'Bằng cử nhân loại giỏi trở lên',
+          'Bằng tiến sĩ',
+          'Bằng thạc sĩ và chứng chỉ ngoại ngữ C1'
+        ],
+        answer: 0,
+        explain: 'Khoản 1c Điều 28: Bằng thạc sĩ trở lên đối với giảng dạy đại học; bằng tiến sĩ đối với giảng dạy sau đại học, hướng dẫn luận văn/luận án.'
+      },
+      {
+        chapter: 3, type: 'Chuẩn nghề nghiệp',
+        q: 'Theo Điều 13, Chuẩn nghề nghiệp nhà giáo được áp dụng như thế nào giữa trường công lập và ngoài công lập?',
+        options: [
+          'Áp dụng thống nhất đối với cả cơ sở giáo dục công lập và ngoài công lập',
+          'Chỉ áp dụng bắt buộc đối với cơ sở giáo dục công lập',
+          'Cơ sở giáo dục ngoài công lập tự ban hành chuẩn riêng',
+          'Chỉ áp dụng cho giáo viên phổ thông'
+        ],
+        answer: 0,
+        explain: 'Khoản 2 Điều 13: Chuẩn nghề nghiệp nhà giáo được áp dụng thống nhất đối với nhà giáo trong cơ sở giáo dục công lập, cơ sở giáo dục ngoài công lập.'
+      },
+      {
+        chapter: 9, type: 'Quy định chuyển tiếp',
+        q: 'Theo Điều 42, nhà giáo có tiếp tục được hưởng phụ cấp thâm niên nhà giáo sau khi Luật có hiệu lực không?',
+        options: [
+          'Tiếp tục hưởng cho đến khi thực hiện cải cách chính sách tiền lương chung',
+          'Chấm dứt ngay từ ngày 01/01/2026',
+          'Chỉ hưởng thêm trong vòng 12 tháng',
+          'Chỉ áp dụng cho giáo viên vùng đặc biệt khó khăn'
+        ],
+        answer: 0,
+        explain: 'Khoản 2 Điều 42: Nhà giáo tiếp tục hưởng phụ cấp thâm niên nhà giáo cho đến khi thực hiện cải cách chính sách tiền lương chung.'
+      },
+      {
+        chapter: 1, type: 'Giải thích từ ngữ',
+        q: 'Theo Điều 4, nhà giáo giảng dạy trình độ sơ cấp, trung cấp trong cơ sở giáo dục nghề nghiệp được gọi là gì?',
+        options: ['Giáo viên', 'Giảng viên', 'Huấn luyện viên', 'Cán bộ đào tạo'],
+        answer: 0,
+        explain: 'Khoản 1 Điều 4: Giáo viên bao gồm cả nhà giáo dạy trình độ sơ cấp, trung cấp trong GDNN. Từ cao đẳng trở lên là Giảng viên.'
+      },
+      {
+        chapter: 2, type: 'Thẩm quyền',
+        q: 'Ai có thẩm quyền ban hành Quy tắc ứng xử của nhà giáo theo Điều 10?',
+        options: [
+          'Bộ trưởng Bộ Giáo dục và Đào tạo',
+          'Chính phủ',
+          'Ủy ban nhân dân cấp tỉnh',
+          'Người đứng đầu cơ sở giáo dục'
+        ],
+        answer: 0,
+        explain: 'Khoản 2 Điều 10: Bộ trưởng Bộ Giáo dục và Đào tạo ban hành quy tắc ứng xử của nhà giáo.'
+      },
+      {
+        chapter: 8, type: 'Quản lý nhà nước',
+        q: 'Theo Điều 38, cơ quan nào là cơ quan đầu mối chịu trách nhiệm trước Chính phủ thực hiện quản lý nhà nước về nhà giáo?',
+        options: [
+          'Bộ Giáo dục và Đào tạo',
+          'Bộ Nội vụ',
+          'Bộ Lao động - Thương binh và Xã hội',
+          'Văn phòng Chính phủ'
+        ],
+        answer: 0,
+        explain: 'Khoản 2 Điều 38: Bộ Giáo dục và Đào tạo là cơ quan đầu mối chịu trách nhiệm trước Chính phủ thực hiện quản lý nhà nước về nhà giáo.'
+      }
+    ];
+
+    // =========================================================================
+    // 2. QUẢN LÝ TRẠNG THÁI & LOCALSTORAGE
+    // =========================================================================
+    const STORAGE_KEY = 'luat_nha_giao_2025_v1';
+    let appState = {
+      progress: {}, // { [articleId]: 'unlearned' | 'review' | 'mastered' }
+      quizStats: { totalTaken: 0, bestPercent: 0, lastPercent: 0 }
+    };
+
+    // UI State
+    let currentTab = 'study';
+    let studyChapterFilter = 'all';
+    let studyStatusFilter = 'all';
+    let clozeMode = false;
+    let expandedArticles = new Set([1]); // Mở sẵn Điều 1
+
+    // Flashcard State
+    let fcDeck = [];
+    let fcIndex = 0;
+    let fcFlipped = false;
+
+    // Quiz State
+    let quizSubMode = 'quiz';
+    let quizQuestions = [];
+    let quizCurrentIdx = 0;
+    let quizScore = 0;
+    let quizWrongItems = [];
+    let quizAnswered = false;
+
+    // Speed Match State
+    let matchPairs = [];
+    let matchSelectedLeft = null;
+    let matchSelectedRight = null;
+    let matchMatchedIds = new Set();
+    let matchMistakes = 0;
+    let matchSeconds = 0;
+    let matchTimerInterval = null;
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          appState.progress = parsed.progress || {};
+          appState.quizStats = parsed.quizStats || { totalTaken: 0, bestPercent: 0, lastPercent: 0 };
+        }
+      } catch (e) {
+        console.error('Lỗi đọc localStorage:', e);
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      } catch (e) {
+        console.error('Lỗi lưu localStorage:', e);
+      }
+    }
+
+    function getStatus(articleId) {
+      return appState.progress[articleId] || 'unlearned';
+    }
+
+    function setStatus(articleId, status) {
+      appState.progress[articleId] = status;
+      saveState();
+      updateHeaderProgress();
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2400);
+    }
+
+    function updateHeaderProgress() {
+      const masteredCount = ARTICLES.filter(a => getStatus(a.id) === 'mastered').length;
+      const pct = Math.round((masteredCount / ARTICLES.length) * 100);
+      document.getElementById('headerProgressText').textContent = `${masteredCount}/${ARTICLES.length} Điều (${pct}%)`;
+      document.getElementById('headerProgressBar').style.width = `${pct}%`;
+    }
+
+    // =========================================================================
+    // 3. ĐIỀU HƯỚNG TAB
+    // =========================================================================
+    function switchTab(tabName) {
+      currentTab = tabName;
+      document.querySelectorAll('.tab-panel').forEach(el => el.classList.add('hidden'));
+      document.getElementById(`tab-${tabName}`).classList.remove('hidden');
+
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('bg-amber-400', 'text-navy-900', 'shadow-sm');
+        btn.classList.add('bg-navy-800/80', 'text-navy-200', 'hover:bg-navy-700', 'hover:text-white');
+      });
+      const activeBtn = document.getElementById(`tab-btn-${tabName}`);
+      activeBtn.classList.remove('bg-navy-800/80', 'text-navy-200', 'hover:bg-navy-700', 'hover:text-white');
+      activeBtn.classList.add('bg-amber-400', 'text-navy-900', 'shadow-sm');
+
+      if (tabName === 'study') renderStudyList();
+      if (tabName === 'flashcard') initFlashcards();
+      if (tabName === 'quiz') {
+        updateQuizStatsBanner();
+        if (quizSubMode === 'match' && matchPairs.length === 0) startSpeedMatch();
+      }
+      if (tabName === 'cheatsheet') renderCheatSheet();
+    }
+
+    // =========================================================================
+    // 4. TAB 1: SỔ TAY & ẨN TỪ KHÓA (ACTIVE RECALL)
+    // =========================================================================
+    function formatClozeText(text, isClozeActive) {
+      return text.replace(/\[\[(.*?)\]\]/g, (_, word) => {
+        if (!isClozeActive) {
+          return `<span class="cloze-word cloze-normal">${word}</span>`;
+        }
+        return `<span class="cloze-word cloze-hidden" onclick="toggleSingleCloze(event, this)" title="Nhấn để xem từ khóa">${word}</span>`;
+      });
+    }
+
+    function toggleSingleCloze(event, el) {
+      event.stopPropagation();
+      if (el.classList.contains('cloze-hidden')) {
+        el.classList.remove('cloze-hidden');
+        el.classList.add('cloze-revealed');
+      } else {
+        el.classList.remove('cloze-revealed');
+        el.classList.add('cloze-hidden');
+      }
+    }
+
+    function toggleClozeMode() {
+      clozeMode = !clozeMode;
+      const btn = document.getElementById('clozeToggleBtn');
+      const label = document.getElementById('clozeLabel');
+      const icon = document.getElementById('clozeIcon');
+      const sub = document.getElementById('clozeSubControls');
+
+      if (clozeMode) {
+        btn.className = 'inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition bg-navy-900 text-amber-300 border-navy-900 shadow-sm';
+        label.textContent = 'Chế độ Che từ khóa (Cloze): BẬT';
+        icon.textContent = '🙈';
+        sub.classList.remove('hidden');
+        sub.classList.add('flex');
+        showToast('Đã bật chế độ Che từ khóa! Chạm vào ô tối để mở đáp án.');
+      } else {
+        btn.className = 'inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition bg-navy-50 text-navy-800 border-navy-200 hover:bg-navy-100';
+        label.textContent = 'Chế độ Che từ khóa (Cloze): TẮT';
+        icon.textContent = '👁️';
+        sub.classList.add('hidden');
+        sub.classList.remove('flex');
+      }
+      renderStudyList();
+    }
+
+    function revealAllCloze(show) {
+      document.querySelectorAll('#studyList .cloze-word').forEach(el => {
+        if (show) {
+          el.classList.remove('cloze-hidden');
+          el.classList.add('cloze-revealed');
+        } else {
+          el.classList.remove('cloze-revealed');
+          el.classList.add('cloze-hidden');
+        }
+      });
+    }
+
+    function renderChapterFilterPills() {
+      const container = document.getElementById('studyChapterFilters');
+      let html = `<button onclick="setStudyChapterFilter('all')" class="px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap border transition ${
+        studyChapterFilter === 'all' ? 'bg-navy-900 text-white border-navy-900' : 'bg-white text-navy-700 border-navy-200 hover:bg-navy-50'
+      }">Tất cả (42)</button>`;
+
+      CHAPTERS.forEach(ch => {
+        const chArts = ARTICLES.filter(a => a.chapter === ch.id);
+        const mastered = chArts.filter(a => getStatus(a.id) === 'mastered').length;
+        const active = studyChapterFilter === ch.id;
+        html += `<button onclick="setStudyChapterFilter(${ch.id})" class="px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap border transition ${
+          active ? 'bg-navy-900 text-amber-300 border-navy-900' : 'bg-white text-navy-700 border-navy-200 hover:bg-navy-50'
+        }">Chương ${ch.roman} <span class="opacity-75">(${mastered}/${chArts.length})</span></button>`;
+      });
+      container.innerHTML = html;
+    }
+
+    function setStudyChapterFilter(ch) {
+      studyChapterFilter = ch;
+      renderChapterFilterPills();
+      renderStudyList();
+    }
+
+    function setStudyStatusFilter(st) {
+      studyStatusFilter = st;
+      document.querySelectorAll('.status-filter-btn').forEach(btn => {
+        const active = btn.dataset.statusFilter === st;
+        btn.className = `status-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition ${
+          active ? 'bg-white text-navy-900 shadow-sm' : 'text-navy-600 hover:text-navy-900'
+        }`;
+      });
+      renderStudyList();
+    }
+
+    function toggleExpandArticle(id) {
+      if (expandedArticles.has(id)) expandedArticles.delete(id);
+      else expandedArticles.add(id);
+      renderStudyList();
+    }
+
+    function toggleExpandAll(expand) {
+      if (expand) ARTICLES.forEach(a => expandedArticles.add(a.id));
+      else expandedArticles.clear();
+      renderStudyList();
+    }
+
+    function handleStudyStatusClick(event, articleId, newStatus) {
+      event.stopPropagation();
+      setStatus(articleId, newStatus);
+      renderChapterFilterPills();
+      renderStudyList();
+      const labels = { unlearned: 'Chưa thuộc', review: 'Cần ôn', mastered: 'Đã thuộc' };
+      showToast(`Điều ${articleId}: Đã đánh dấu "${labels[newStatus]}"`);
+    }
+
+    function renderStudyList() {
+      const query = (document.getElementById('studySearch').value || '').trim().toLowerCase();
+      const filtered = ARTICLES.filter(art => {
+        if (studyChapterFilter !== 'all' && art.chapter !== studyChapterFilter) return false;
+        if (studyStatusFilter !== 'all' && getStatus(art.id) !== studyStatusFilter) return false;
+        if (query) {
+          const hay = `điều ${art.id} ${art.title} ${art.items.join(' ').replace(/\[\[|\]\]/g, '')}`.toLowerCase();
+          return hay.includes(query);
+        }
+        return true;
+      });
+
+      document.getElementById('studyCountBadge').textContent = `Hiển thị ${filtered.length}/${ARTICLES.length} Điều`;
+      const container = document.getElementById('studyList');
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="bg-white rounded-2xl border border-navy-100 p-10 text-center space-y-2">
+            <div class="text-4xl">🔎</div>
+            <p class="font-bold text-navy-900">Không tìm thấy Điều luật nào phù hợp</p>
+            <p class="text-sm text-navy-500">Thử xóa từ khóa tìm kiếm hoặc chọn bộ lọc "Tất cả".</p>
+          </div>`;
+        return;
+      }
+
+      const statusMeta = {
+        unlearned: { badge: 'bg-slate-100 text-slate-600', text: 'Chưa học' },
+        review: { badge: 'bg-amber-100 text-amber-800', text: 'Cần ôn' },
+        mastered: { badge: 'bg-emerald-100 text-emerald-800', text: 'Đã thuộc' }
+      };
+
+      container.innerHTML = filtered.map(art => {
+        const ch = CHAPTERS.find(c => c.id === art.chapter);
+        const st = getStatus(art.id);
+        const isOpen = expandedArticles.has(art.id);
+
+        const itemsHtml = art.items.map(line => {
+          const isSub = line.startsWith('   ');
+          return `<p class="${isSub ? 'pl-5 text-navy-700' : 'text-navy-900'} leading-relaxed">${formatClozeText(line.trim(), clozeMode)}</p>`;
+        }).join('');
+
+        return `
+          <article class="bg-white rounded-2xl shadow-sm border ${st === 'mastered' ? 'border-emerald-200' : st === 'review' ? 'border-amber-200' : 'border-navy-100'} overflow-hidden transition">
+            <!-- Header -->
+            <div onclick="toggleExpandArticle(${art.id})" class="p-4 flex items-center justify-between gap-3 cursor-pointer hover:bg-cream-50/80 transition select-none">
+              <div class="flex items-start sm:items-center gap-3 min-w-0">
+                <span class="shrink-0 px-2.5 py-1 rounded-xl bg-navy-900 text-amber-300 text-xs font-extrabold">Điều ${art.id}</span>
+                <div class="min-w-0">
+                  <h3 class="text-sm sm:text-base font-bold text-navy-900 leading-snug">${art.title}</h3>
+                  <p class="text-xs text-navy-500 mt-0.5">Chương ${ch.roman}: ${ch.title}</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <span class="hidden sm:inline-block px-2.5 py-1 rounded-lg text-xs font-semibold ${statusMeta[st].badge}">${statusMeta[st].text}</span>
+                <span class="w-7 h-7 rounded-lg bg-navy-50 text-navy-600 flex items-center justify-center text-xs font-bold transition-transform ${isOpen ? 'rotate-180' : ''}">▼</span>
+              </div>
+            </div>
+
+            <!-- Body -->
+            ${isOpen ? `
+              <div class="px-4 sm:px-5 pb-4 pt-2 border-t border-navy-100 space-y-3 bg-cream-50/40">
+                <div class="text-sm space-y-1.5">${itemsHtml}</div>
+
+                <div class="p-3 rounded-xl bg-amber-50/80 border border-amber-200/80 text-xs sm:text-sm text-amber-900">
+                  <span class="font-bold">💡 Mẹo nhớ nhanh:</span> ${art.tip}
+                </div>
+
+                <!-- 3 Status Buttons -->
+                <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-navy-100">
+                  <span class="text-xs font-medium text-navy-500">Đánh dấu mức độ thuộc:</span>
+                  <div class="flex items-center gap-1.5">
+                    <button onclick="handleStudyStatusClick(event, ${art.id}, 'unlearned')" class="px-3 py-1.5 rounded-lg text-xs font-semibold border transition ${st === 'unlearned' ? 'bg-slate-700 text-white border-slate-700' : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'}">Chưa thuộc</button>
+                    <button onclick="handleStudyStatusClick(event, ${art.id}, 'review')" class="px-3 py-1.5 rounded-lg text-xs font-semibold border transition ${st === 'review' ? 'bg-amber-500 text-white border-amber-500' : 'bg-white text-amber-700 border-amber-200 hover:bg-amber-50'}">Cần ôn</button>
+                    <button onclick="handleStudyStatusClick(event, ${art.id}, 'mastered')" class="px-3 py-1.5 rounded-lg text-xs font-semibold border transition ${st === 'mastered' ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-white text-emerald-700 border-emerald-200 hover:bg-emerald-50'}">✓ Đã thuộc</button>
+                  </div>
+                </div>
+              </div>
+            ` : ''}
+          </article>
+        `;
+      }).join('');
+    }
+
+    // =========================================================================
+    // 5. TAB 2: FLASHCARD THÔNG MINH
+    // =========================================================================
+    function initFlashcards() {
+      const chVal = document.getElementById('fcChapterSelect').value;
+      const onlyUnmastered = document.getElementById('fcOnlyUnmastered').checked;
+
+      fcDeck = ARTICLES.filter(a => {
+        if (chVal !== 'all' && a.chapter !== Number(chVal)) return false;
+        if (onlyUnmastered && getStatus(a.id) === 'mastered') return false;
+        return true;
+      });
+      fcIndex = 0;
+      fcFlipped = false;
+      renderCurrentFlashcard();
+    }
+
+    function shuffleFlashcards() {
+      for (let i = fcDeck.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [fcDeck[i], fcDeck[j]] = [fcDeck[j], fcDeck[i]];
+      }
+      fcIndex = 0;
+      fcFlipped = false;
+      renderCurrentFlashcard();
+      showToast('🔀 Đã trộn ngẫu nhiên bộ thẻ!');
+    }
+
+    function renderCurrentFlashcard() {
+      const emptyEl = document.getElementById('fcEmptyState');
+      const wrapEl = document.getElementById('fcCardWrapper');
+      const counterEl = document.getElementById('fcCounter');
+
+      if (fcDeck.length === 0) {
+        emptyEl.classList.remove('hidden');
+        wrapEl.classList.add('hidden');
+        counterEl.textContent = '0 / 0';
+        return;
+      }
+
+      emptyEl.classList.add('hidden');
+      wrapEl.classList.remove('hidden');
+      if (fcIndex >= fcDeck.length) fcIndex = 0;
+
+      const art = fcDeck[fcIndex];
+      const ch = CHAPTERS.find(c => c.id === art.chapter);
+      const mode = document.getElementById('fcModeSelect').value;
+      const st = getStatus(art.id);
+      const stLabels = { unlearned: 'Chưa học', review: 'Cần ôn', mastered: 'Đã thuộc ✓' };
+
+      counterEl.textContent = `${fcIndex + 1} / ${fcDeck.length}`;
+      document.getElementById('fcInner').classList.toggle('is-flipped', fcFlipped);
+
+      // Front
+      document.getElementById('fcFrontChapter').textContent = `Chương ${ch.roman}: ${ch.title}`;
+      document.getElementById('fcFrontStatus').textContent = stLabels[st];
+
+      if (mode === 'num-to-content') {
+        document.getElementById('fcFrontBadge').textContent = 'Hỏi tên & nội dung';
+        document.getElementById('fcFrontMain').textContent = `Điều ${art.id}`;
+        document.getElementById('fcFrontSub').textContent = 'Điều này có tên là gì và gồm những ý chính nào?';
+      } else if (mode === 'title-to-num') {
+        document.getElementById('fcFrontBadge').textContent = 'Hỏi số Điều';
+        document.getElementById('fcFrontMain').textContent = art.title;
+        document.getElementById('fcFrontSub').textContent = 'Nội dung này nằm ở Điều số mấy trong Luật Nhà giáo 2025?';
+      } else {
+        document.getElementById('fcFrontBadge').textContent = 'Tình huống / Gợi ý → Số Điều';
+        const cleanSample = art.items[0].replace(/\[\[|\]\]/g, '');
+        document.getElementById('fcFrontMain').textContent = `"${cleanSample}"`;
+        document.getElementById('fcFrontSub').textContent = `Gợi ý thêm: ${art.tip}`;
+      }
+
+      // Back
+      document.getElementById('fcBackChapter').textContent = `Chương ${ch.roman} • ${ch.title}`;
+      document.getElementById('fcBackTitle').textContent = `Điều ${art.id}. ${art.title}`;
+      document.getElementById('fcBackContent').innerHTML = art.items.map(line => {
+        const isSub = line.startsWith('   ');
+        const clean = line.trim().replace(/\[\[(.*?)\]\]/g, '<strong class="text-navy-900">$1</strong>');
+        return `<p class="${isSub ? 'pl-4 text-navy-700' : 'text-navy-900'} leading-relaxed">${clean}</p>`;
+      }).join('');
+      document.getElementById('fcBackTip').textContent = art.tip;
+    }
+
+    function flipFlashcard() {
+      fcFlipped = !fcFlipped;
+      document.getElementById('fcInner').classList.toggle('is-flipped', fcFlipped);
+    }
+
+    function nextFlashcard() {
+      if (fcDeck.length === 0) return;
+      fcFlipped = false;
+      fcIndex = (fcIndex + 1) % fcDeck.length;
+      renderCurrentFlashcard();
+    }
+
+    function prevFlashcard() {
+      if (fcDeck.length === 0) return;
+      fcFlipped = false;
+      fcIndex = (fcIndex - 1 + fcDeck.length) % fcDeck.length;
+      renderCurrentFlashcard();
+    }
+
+    function rateFlashcard(action) {
+      if (fcDeck.length === 0) return;
+      const art = fcDeck[fcIndex];
+      fcFlipped = false;
+
+      if (action === 'forgot') {
+        setStatus(art.id, 'unlearned');
+        // Đưa xuống cuối bộ để lặp lại
+        fcDeck.splice(fcIndex, 1);
+        fcDeck.push(art);
+        showToast(`🔁 Đã đưa Điều ${art.id} xuống cuối để lặp lại!`);
+      } else if (action === 'review') {
+        setStatus(art.id, 'review');
+        fcIndex = (fcIndex + 1) % fcDeck.length;
+        showToast(`📝 Điều ${art.id} → Cần ôn`);
+      } else if (action === 'mastered') {
+        setStatus(art.id, 'mastered');
+        if (document.getElementById('fcOnlyUnmastered').checked) {
+          fcDeck.splice(fcIndex, 1);
+        } else {
+          fcIndex = (fcIndex + 1) % fcDeck.length;
+        }
+        showToast(`✅ Điều ${art.id} → Đã thuộc lòng!`);
+      }
+      renderCurrentFlashcard();
+    }
+
+    // Keyboard shortcuts for Flashcard
+    document.addEventListener('keydown', (e) => {
+      if (currentTab !== 'flashcard') return;
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+      if (e.code === 'Space') {
+        e.preventDefault();
+        flipFlashcard();
+      } else if (e.code === 'ArrowRight') {
+        nextFlashcard();
+      } else if (e.code === 'ArrowLeft') {
+        prevFlashcard();
+      }
+    });
+
+    // =========================================================================
+    // 6. TAB 3: LUYỆN THI (QUIZ) & GHÉP CẶP (SPEED MATCH)
+    // =========================================================================
+    function switchQuizSubMode(mode) {
+      quizSubMode = mode;
+      const btnQuiz = document.getElementById('submode-btn-quiz');
+      const btnMatch = document.getElementById('submode-btn-match');
+      const panelQuiz = document.getElementById('quiz-submode-quiz');
+      const panelMatch = document.getElementById('quiz-submode-match');
+
+      if (mode === 'quiz') {
+        btnQuiz.className = 'px-5 py-2.5 rounded-xl text-sm font-bold transition bg-navy-900 text-amber-300 shadow-sm';
+        btnMatch.className = 'px-5 py-2.5 rounded-xl text-sm font-bold transition text-navy-600 hover:bg-navy-50';
+        panelQuiz.classList.remove('hidden');
+        panelMatch.classList.add('hidden');
+      } else {
+        btnMatch.className = 'px-5 py-2.5 rounded-xl text-sm font-bold transition bg-navy-900 text-amber-300 shadow-sm';
+        btnQuiz.className = 'px-5 py-2.5 rounded-xl text-sm font-bold transition text-navy-600 hover:bg-navy-50';
+        panelMatch.classList.remove('hidden');
+        panelQuiz.classList.add('hidden');
+        if (matchPairs.length === 0) startSpeedMatch();
+      }
+    }
+
+    function updateQuizStatsBanner() {
+      const banner = document.getElementById('quizBestScoreBanner');
+      if (appState.quizStats.totalTaken > 0) {
+        banner.classList.remove('hidden');
+        document.getElementById('quizStatsText').textContent =
+          `Gần nhất: ${appState.quizStats.lastPercent}% • Cao nhất: ${appState.quizStats.bestPercent}% (${appState.quizStats.totalTaken} lượt)`;
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    function shuffleArray(arr) {
+      const a = [...arr];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function generateQuizQuestions(scope, count) {
+      const poolArticles = scope === 'all' ? ARTICLES : ARTICLES.filter(a => a.chapter === Number(scope));
+      let generated = [];
+
+      // 1. Thêm các câu hỏi chuyên sâu trong phạm vi
+      const specialFiltered = scope === 'all'
+        ? SPECIAL_QUIZ_BANK
+        : SPECIAL_QUIZ_BANK.filter(q => q.chapter === Number(scope));
+
+      specialFiltered.forEach(sq => {
+        const correctText = sq.options[sq.answer];
+        const shuffledOpts = shuffleArray(sq.options);
+        generated.push({
+          type: sq.type,
+          q: sq.q,
+          options: shuffledOpts,
+          answer: shuffledOpts.indexOf(correctText),
+          explain: sq.explain
+        });
+      });
+
+      // 2. Sinh câu hỏi tự động từ các Điều trong phạm vi
+      const shuffledArts = shuffleArray(poolArticles);
+      shuffledArts.forEach(art => {
+        // Loại A: Hỏi tên Điều từ Số Điều
+        const distractorsA = shuffleArray(ARTICLES.filter(x => x.id !== art.id)).slice(0, 3);
+        const optsA = shuffleArray([art.title, ...distractorsA.map(d => d.title)]);
+        generated.push({
+          type: 'Số Điều → Tên Điều',
+          q: `Điều ${art.id} của Luật Nhà giáo 2025 quy định về nội dung nào sau đây?`,
+          options: optsA,
+          answer: optsA.indexOf(art.title),
+          explain: `Điều ${art.id}: "${art.title}". Mẹo nhớ: ${art.tip}`
+        });
+
+        // Loại B: Hỏi số Điều từ Tên Điều
+        const distractorsB = shuffleArray(ARTICLES.filter(x => x.id !== art.id)).slice(0, 3);
+        const correctB = `Điều ${art.id}`;
+        const optsB = shuffleArray([correctB, ...distractorsB.map(d => `Điều ${d.id}`)]);
+        generated.push({
+          type: 'Tên Điều → Số Điều',
+          q: `Nội dung "${art.title}" được quy định tại Điều nào của Luật Nhà giáo 2025?`,
+          options: optsB,
+          answer: optsB.indexOf(correctB),
+          explain: `"${art.title}" nằm tại Điều ${art.id} (Chương ${CHAPTERS.find(c => c.id === art.chapter).roman}).`
+        });
+      });
+
+      return shuffleArray(generated).slice(0, Math.min(count, generated.length));
+    }
+
+    function startQuiz() {
+      const scope = document.getElementById('quizScope').value;
+      const count = Number(document.getElementById('quizCount').value);
+
+      quizQuestions = generateQuizQuestions(scope, count);
+      quizCurrentIdx = 0;
+      quizScore = 0;
+      quizWrongItems = [];
+      quizAnswered = false;
+
+      document.getElementById('quizSetup').classList.add('hidden');
+      document.getElementById('quizResult').classList.add('hidden');
+      document.getElementById('quizActive').classList.remove('hidden');
+
+      renderQuizQuestion();
+    }
+
+    function renderQuizQuestion() {
+      const qObj = quizQuestions[quizCurrentIdx];
+      quizAnswered = false;
+
+      document.getElementById('quizProgressLabel').textContent = `Câu ${quizCurrentIdx + 1} / ${quizQuestions.length}`;
+      document.getElementById('quizLiveScore').textContent = `Đúng: ${quizScore}`;
+      document.getElementById('quizProgressBar').style.width = `${((quizCurrentIdx + 1) / quizQuestions.length) * 100}%`;
+      document.getElementById('quizQuestionType').textContent = qObj.type;
+      document.getElementById('quizQuestionText').textContent = qObj.q;
+
+      const feedbackEl = document.getElementById('quizFeedback');
+      feedbackEl.classList.add('hidden');
+      document.getElementById('quizNextBtn').classList.add('hidden');
+
+      const letters = ['A', 'B', 'C', 'D'];
+      document.getElementById('quizOptions').innerHTML = qObj.options.map((opt, idx) => `
+        <button onclick="selectQuizOption(${idx})" id="quiz-opt-${idx}" class="w-full text-left p-3.5 rounded-xl border border-navy-200 bg-cream-50 hover:bg-navy-50 hover:border-navy-400 text-sm font-medium text-navy-900 transition flex items-start gap-3">
+          <span class="shrink-0 w-6 h-6 rounded-lg bg-white border border-navy-200 flex items-center justify-center text-xs font-bold text-navy-700">${letters[idx]}</span>
+          <span class="leading-snug">${opt}</span>
+        </button>
+      `).join('');
+    }
+
+    function selectQuizOption(selectedIdx) {
+      if (quizAnswered) return;
+      quizAnswered = true;
+
+      const qObj = quizQuestions[quizCurrentIdx];
+      const isCorrect = selectedIdx === qObj.answer;
+
+      // Style options
+      qObj.options.forEach((_, idx) => {
+        const btn = document.getElementById(`quiz-opt-${idx}`);
+        btn.disabled = true;
+        btn.classList.remove('hover:bg-navy-50', 'hover:border-navy-400');
+        if (idx === qObj.answer) {
+          btn.className = 'w-full text-left p-3.5 rounded-xl border-2 border-emerald-500 bg-emerald-50 text-sm font-bold text-emerald-900 flex items-start gap-3';
+        } else if (idx === selectedIdx && !isCorrect) {
+          btn.className = 'w-full text-left p-3.5 rounded-xl border-2 border-rose-500 bg-rose-50 text-sm font-semibold text-rose-900 flex items-start gap-3';
+        } else {
+          btn.classList.add('opacity-60');
+        }
+      });
+
+      const feedbackEl = document.getElementById('quizFeedback');
+      feedbackEl.classList.remove('hidden');
+      if (isCorrect) {
+        quizScore++;
+        document.getElementById('quizLiveScore').textContent = `Đúng: ${quizScore}`;
+        feedbackEl.className = 'p-4 rounded-xl text-sm leading-relaxed border bg-emerald-50 border-emerald-200 text-emerald-900';
+        feedbackEl.innerHTML = `<strong>✅ Chính xác!</strong> ${qObj.explain}`;
+      } else {
+        quizWrongItems.push({ q: qObj.q, correct: qObj.options[qObj.answer], explain: qObj.explain });
+        feedbackEl.className = 'p-4 rounded-xl text-sm leading-relaxed border bg-rose-50 border-rose-200 text-rose-900';
+        feedbackEl.innerHTML = `<strong>❌ Chưa đúng!</strong> ${qObj.explain}`;
+      }
+
+      const nextBtn = document.getElementById('quizNextBtn');
+      nextBtn.classList.remove('hidden');
+      nextBtn.textContent = quizCurrentIdx === quizQuestions.length - 1 ? 'Xem kết quả →' : 'Câu tiếp theo →';
+    }
+
+    function nextQuizQuestion() {
+      if (quizCurrentIdx < quizQuestions.length - 1) {
+        quizCurrentIdx++;
+        renderQuizQuestion();
+      } else {
+        finishQuiz();
+      }
+    }
+
+    function finishQuiz() {
+      const pct = Math.round((quizScore / quizQuestions.length) * 100);
+      appState.quizStats.totalTaken++;
+      appState.quizStats.lastPercent = pct;
+      if (pct > appState.quizStats.bestPercent) appState.quizStats.bestPercent = pct;
+      saveState();
+
+      document.getElementById('quizActive').classList.add('hidden');
+      document.getElementById('quizResult').classList.remove('hidden');
+
+      document.getElementById('quizResultEmoji').textContent = pct >= 80 ? '🏆' : pct >= 50 ? '👍' : '📚';
+      document.getElementById('quizResultScore').textContent = `Bạn đạt ${quizScore}/${quizQuestions.length} câu đúng (${pct}%)`;
+
+      const wrongWrap = document.getElementById('quizWrongListWrapper');
+      if (quizWrongItems.length > 0) {
+        wrongWrap.classList.remove('hidden');
+        document.getElementById('quizWrongList').innerHTML = quizWrongItems.map((w, i) => `
+          <div class="p-3.5 rounded-xl bg-rose-50/70 border border-rose-200 text-xs sm:text-sm space-y-1">
+            <p class="font-bold text-navy-900">${i + 1}. ${w.q}</p>
+            <p class="text-emerald-800 font-semibold">✓ Đáp án đúng: ${w.correct}</p>
+            <p class="text-navy-600">${w.explain}</p>
+          </div>
+        `).join('');
+      } else {
+        wrongWrap.classList.add('hidden');
+      }
+    }
+
+    function resetQuizToSetup() {
+      document.getElementById('quizActive').classList.add('hidden');
+      document.getElementById('quizResult').classList.add('hidden');
+      document.getElementById('quizSetup').classList.remove('hidden');
+      updateQuizStatsBanner();
+    }
+
+    // --- SPEED MATCH ---
+    function startSpeedMatch() {
+      clearInterval(matchTimerInterval);
+      const scope = document.getElementById('matchScopeSelect').value;
+
+      if (scope === 'random6') {
+        matchPairs = shuffleArray(ARTICLES).slice(0, 6);
+      } else {
+        matchPairs = ARTICLES.filter(a => a.chapter === Number(scope));
+      }
+
+      matchSelectedLeft = null;
+      matchSelectedRight = null;
+      matchMatchedIds = new Set();
+      matchMistakes = 0;
+      matchSeconds = 0;
+
+      document.getElementById('matchWinBanner').classList.add('hidden');
+      document.getElementById('matchMistakes').textContent = '0';
+      document.getElementById('matchProgress').textContent = `0/${matchPairs.length}`;
+      document.getElementById('matchTimer').textContent = '00:00';
+
+      const leftList = shuffleArray(matchPairs);
+      const rightList = shuffleArray(matchPairs);
+
+      document.getElementById('matchColLeft').innerHTML = leftList.map(a => `
+        <button id="m-left-${a.id}" onclick="selectMatch('left', ${a.id})" class="w-full p-3.5 rounded-xl border border-navy-200 bg-cream-50 hover:bg-navy-50 text-left font-extrabold text-sm text-navy-900 transition">
+          Điều ${a.id}
+        </button>
+      `).join('');
+
+      document.getElementById('matchColRight').innerHTML = rightList.map(a => `
+        <button id="m-right-${a.id}" onclick="selectMatch('right', ${a.id})" class="w-full p-3.5 rounded-xl border border-navy-200 bg-cream-50 hover:bg-navy-50 text-left font-medium text-sm text-navy-800 transition">
+          ${a.title}
+        </button>
+      `).join('');
+
+      matchTimerInterval = setInterval(() => {
+        matchSeconds++;
+        const m = String(Math.floor(matchSeconds / 60)).padStart(2, '0');
+        const s = String(matchSeconds % 60).padStart(2, '0');
+        document.getElementById('matchTimer').textContent = `${m}:${s}`;
+      }, 1000);
+    }
+
+    function selectMatch(side, id) {
+      if (matchMatchedIds.has(id)) return;
+
+      if (side === 'left') {
+        if (matchSelectedLeft) document.getElementById(`m-left-${matchSelectedLeft}`)?.classList.remove('ring-2', 'ring-navy-800', 'bg-navy-100');
+        matchSelectedLeft = id;
+        document.getElementById(`m-left-${id}`).classList.add('ring-2', 'ring-navy-800', 'bg-navy-100');
+      } else {
+        if (matchSelectedRight) document.getElementById(`m-right-${matchSelectedRight}`)?.classList.remove('ring-2', 'ring-navy-800', 'bg-navy-100');
+        matchSelectedRight = id;
+        document.getElementById(`m-right-${id}`).classList.add('ring-2', 'ring-navy-800', 'bg-navy-100');
+      }
+
+      if (matchSelectedLeft && matchSelectedRight) {
+        const leftBtn = document.getElementById(`m-left-${matchSelectedLeft}`);
+        const rightBtn = document.getElementById(`m-right-${matchSelectedRight}`);
+
+        if (matchSelectedLeft === matchSelectedRight) {
+          // Matched!
+          matchMatchedIds.add(matchSelectedLeft);
+          [leftBtn, rightBtn].forEach(b => {
+            b.disabled = true;
+            b.className = 'w-full p-3.5 rounded-xl border-2 border-emerald-400 bg-emerald-50 text-left font-bold text-sm text-emerald-800 opacity-75 transition';
+          });
+          document.getElementById('matchProgress').textContent = `${matchMatchedIds.size}/${matchPairs.length}`;
+
+          if (matchMatchedIds.size === matchPairs.length) {
+            clearInterval(matchTimerInterval);
+            document.getElementById('matchWinBanner').classList.remove('hidden');
+            document.getElementById('matchWinStats').textContent =
+              `Thời gian: ${document.getElementById('matchTimer').textContent} • Số lần ghép sai: ${matchMistakes}`;
+          }
+        } else {
+          // Wrong!
+          matchMistakes++;
+          document.getElementById('matchMistakes').textContent = matchMistakes;
+          [leftBtn, rightBtn].forEach(b => {
+            b.classList.add('animate-shake', 'border-rose-500', 'bg-rose-50');
+            setTimeout(() => {
+              b.classList.remove('animate-shake', 'border-rose-500', 'bg-rose-50', 'ring-2', 'ring-navy-800', 'bg-navy-100');
+            }, 400);
+          });
+        }
+        matchSelectedLeft = null;
+        matchSelectedRight = null;
+      }
+    }
+
+    // =========================================================================
+    // 7. TAB 4: BẢNG MẸO NHỚ & CON SỐ VÀNG
+    // =========================================================================
+    function renderCheatSheet() {
+      // 9 Chapters
+      document.getElementById('cheatChapterGrid').innerHTML = CHAPTERS.map(ch => {
+        const chArts = ARTICLES.filter(a => a.chapter === ch.id);
+        const mastered = chArts.filter(a => getStatus(a.id) === 'mastered').length;
+        const pct = Math.round((mastered / chArts.length) * 100);
+        return `
+          <div onclick="jumpToChapter(${ch.id})" class="p-4 rounded-2xl border ${ch.color} cursor-pointer hover:shadow-md transition flex flex-col justify-between gap-2.5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-extrabold uppercase tracking-wider">Chương ${ch.roman}</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-white/80 text-xs font-bold shadow-sm">${ch.range}</span>
+            </div>
+            <h3 class="text-sm font-bold leading-snug">${ch.title}</h3>
+            <div class="space-y-1">
+              <div class="flex justify-between text-[11px] font-semibold opacity-80">
+                <span>Tiến độ: ${mastered}/${chArts.length} Điều</span>
+                <span>${pct}%</span>
+              </div>
+              <div class="w-full h-1.5 bg-white/70 rounded-full overflow-hidden">
+                <div class="h-full bg-navy-800 rounded-full" style="width:${pct}%"></div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // Golden Numbers
+      document.getElementById('cheatNumbersGrid').innerHTML = GOLDEN_NUMBERS.map(item => `
+        <div class="p-4 rounded-2xl bg-cream-50 border border-navy-100 hover:border-amber-300 transition space-y-1.5">
+          <div class="inline-block px-3 py-1 rounded-xl bg-navy-900 text-amber-300 font-extrabold text-sm">${item.num}</div>
+          <h4 class="text-sm font-bold text-navy-900">${item.label}</h4>
+          <p class="text-xs text-navy-600 leading-relaxed">${item.desc}</p>
+        </div>
+      `).join('');
+    }
+
+    function jumpToChapter(chapterId) {
+      studyChapterFilter = chapterId;
+      studyStatusFilter = 'all';
+      document.getElementById('studySearch').value = '';
+      switchTab('study');
+      renderChapterFilterPills();
+      setStudyStatusFilter('all');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // =========================================================================
+    // 8. MODAL ĐẶT LẠI TIẾN ĐỘ & KHỞI TẠO
+    // =========================================================================
+    function openResetModal() {
+      const m = document.getElementById('resetModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function closeResetModal() {
+      const m = document.getElementById('resetModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function confirmResetProgress() {
+      appState = { progress: {}, quizStats: { totalTaken: 0, bestPercent: 0, lastPercent: 0 } };
+      saveState();
+      closeResetModal();
+      updateHeaderProgress();
+      renderChapterFilterPills();
+      renderStudyList();
+      updateQuizStatsBanner();
+      if (currentTab === 'flashcard') initFlashcards();
+      if (currentTab === 'cheatsheet') renderCheatSheet();
+      showToast('↺ Đã đặt lại toàn bộ tiến độ học tập!');
+    }
+
+    function populateChapterSelects() {
+      const fcSel = document.getElementById('fcChapterSelect');
+      const qSel = document.getElementById('quizScope');
+      const mSel = document.getElementById('matchScopeSelect');
+
+      CHAPTERS.forEach(ch => {
+        const label = `Chương ${ch.roman}: ${ch.title} (${ch.range})`;
+        fcSel.insertAdjacentHTML('beforeend', `<option value="${ch.id}">${label}</option>`);
+        qSel.insertAdjacentHTML('beforeend', `<option value="${ch.id}">${label}</option>`);
+        mSel.insertAdjacentHTML('beforeend', `<option value="${ch.id}">Chương ${ch.roman} (${ch.range})</option>`);
+      });
+    }
+
+    window.onload = function () {
+      loadState();
+      populateChapterSelects();
+      updateHeaderProgress();
+      renderChapterFilterPills();
+      setStudyStatusFilter('all');
+
+      // Khởi tạo giao diện nút Cloze mặc định
+      document.getElementById('clozeToggleBtn').className =
+        'inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition bg-navy-50 text-navy-800 border-navy-200 hover:bg-navy-100';
+
+      switchQuizSubMode('quiz');
+      switchTab('study');
+    };
+  </script>
+</body>
+</html>
